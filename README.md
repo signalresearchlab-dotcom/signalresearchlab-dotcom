@@ -40,6 +40,15 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 
 ---
 
+### Proprietary 6-Stage SIGINT & DSP Architecture (`PART-A` → `PART-F`)
+* **PART-A (Evidence Acquisition & Preservation):** Forensic IQ intake, SHA-256 chain-of-custody hashing & format validation.
+* **PART-B (Advanced Pre-Demodulation):** Sub-Hz CFO recovery, I/Q imbalance compensation & adaptive burst gating.
+* **PART-C (Demodulation Readiness):** Baud-rate estimation, matched-filter synthesis & link-budget SNR profiling.
+* **PART-D (Multi-Domain Demodulation):** Coherent/non-coherent `FSK/MFSK`, `2-PPM`, `PSK` & `OOK` engines.
+* **PART-E (Digital Recovery Pipeline):** Symbol timing recovery, soft-decision bit slicing & frame synchronization.
+* **PART-F (Protocol Reverse Engineering):** Galois-field (`GF(2)` / `GF(2^m)`) parity solvers & automated state-machine extraction.
+*(Core framework source maintained in a private repository; live demos available during technical interviews.)*
+
 ### Technical Stack
 `Python` • `NumPy / SciPy` • `C++17` • `Linux / Bash` • `GNU Radio / RTL-SDR` • `FFT / Spectral Analysis` • `GeoJSON / Leaflet`
 
