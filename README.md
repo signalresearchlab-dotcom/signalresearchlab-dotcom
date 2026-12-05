@@ -1,4 +1,4 @@
-![Signal Research Lab Banner](https://github.com)
+![Signal Research Lab Banner](./srl_github_banner.png)
 
 # Signal Research Lab (SRL) — RF & DSP Reverse Engineering
 
