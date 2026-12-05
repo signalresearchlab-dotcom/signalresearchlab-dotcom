@@ -6,56 +6,31 @@
   <title>Signal Research Lab | Shahnawaz Khurram</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: #f8fafc;
-      color: #0f172a;
-      line-height: 1.6;
-    }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
-    .topbar {
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
-      padding: 14px 24px; border-radius: 12px; background: #ffffff;
-      border: 1px solid #e2e8f0; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04); margin-bottom: 24px;
-    }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background-color: #f8fafc; color: #0f172a; line-height: 1.6; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 20px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding: 14px 24px; border-radius: 12px; background: #ffffff; border: 1px solid #e2e8f0; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04); margin-bottom: 20px; }
     .logo { font-weight: 800; font-size: 1.08rem; letter-spacing: 0.4px; color: #0f172a; }
     .logo span { color: #0284c7; }
     .links { display: flex; gap: 20px; font-size: 0.92rem; }
     .links a { color: #475569; text-decoration: none; font-weight: 600; }
     .links a:hover { color: #0284c7; }
-    .hero {
-      background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px;
-      padding: 36px 32px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05); margin-bottom: 24px;
-    }
-    .pill {
-      display: inline-block; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.5px;
-      color: #0284c7; background: #e0f2fe; padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
-    }
+    .banner { width: 100%; border-radius: 14px; border: 1px solid #e2e8f0; margin-bottom: 22px; display: block; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06); }
+    .hero { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 34px 32px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05); margin-bottom: 24px; }
+    .pill { display: inline-block; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.5px; color: #0284c7; background: #e0f2fe; padding: 4px 12px; border-radius: 999px; margin-bottom: 14px; }
     .hero h1 { font-size: 2.15rem; font-weight: 800; color: #0f172a; margin-bottom: 6px; }
     .hero .role { font-size: 1.05rem; color: #0284c7; font-weight: 600; margin-bottom: 10px; }
     .hero .info { font-size: 0.92rem; color: #475569; margin-bottom: 22px; }
     .btns { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn { padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.9rem; }
     .btn-main { background: #0284c7; color: #ffffff; }
-    .btn-main:hover { background: #0369a1; }
     .btn-sec { background: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1; }
-    .btn-sec:hover { border-color: #0284c7; color: #0284c7; }
-    .metrics {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 32px;
-    }
-    .m-box {
-      background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px;
-      padding: 18px; text-align: center; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
-    }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 32px; }
+    .m-box { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; text-align: center; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03); }
     .m-num { font-size: 1.45rem; font-weight: 800; color: #059669; }
     .m-txt { font-size: 0.82rem; color: #475569; margin-top: 4px; }
     h2 { font-size: 1.25rem; color: #0f172a; margin-bottom: 16px; font-weight: 700; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-    .card {
-      background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px;
-      padding: 22px; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
-      display: flex; flex-direction: column; justify-content: space-between;
-    }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 22px; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04); display: flex; flex-direction: column; justify-content: space-between; }
     .card:hover { border-color: #0284c7; transform: translateY(-2px); }
     .tag { font-size: 0.72rem; font-weight: 700; color: #0284c7; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; display: block; }
     .card h3 { font-size: 1.05rem; color: #0f172a; margin-bottom: 8px; }
@@ -74,12 +49,12 @@
         <a href="mailto:signalresearchlab@gmail.com">Contact</a>
       </div>
     </div>
-    <img src="./srl_github_banner.png" alt="Signal Research Lab Banner" style="width:100%; border-radius:14px; border:1px solid #e2e8f0; margin-bottom:24px; display:block; box-shadow:0 4px 16px rgba(15,23,42,0.06);" />
+    <img src="./srl_github_banner.png" alt="Signal Research Lab Banner" class="banner" />
     <div class="hero">
       <span class="pill">SDR • SIGINT / ELINT • RADAR &amp; SATELLITE TELEMETRY</span>
       <h1>Shahnawaz Khurram</h1>
       <div class="role">Principal RF &amp; DSP Reverse-Engineering Engineer — Signal Research Lab</div>
-      <div class="info">Karachi, Pakistan &nbsp;•&nbsp; LLB • B.Com • CIT &nbsp;•&nbsp; +92 333 2522802 &nbsp;•&nbsp; signalresearchlab@gmail.com</div>
+      <div class="info">Karachi, Pakistan &nbsp;•&nbsp; LLB • B.Com • CIT &nbsp;•&nbsp; +92 333 2522802 &nbsp;|&nbsp; signalresearchlab@gmail.com</div>
       <div class="btns">
         <a href="https://github.com/signalresearchlab-dotcom" class="btn btn-main" target="_blank">View GitHub Portfolio</a>
         <a href="https://github.com/signalresearchlab-dotcom/signalresearchlab-dotcom/blob/main/CV.md" class="btn btn-sec" target="_blank">Open Full CV (CV.md)</a>
