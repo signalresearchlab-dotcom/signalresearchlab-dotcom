@@ -1,0 +1,32 @@
+# Signal Research Lab (SRL) — RF & DSP Reverse Engineering
+
+**SIGINT • ELINT • FISINT • Software-Defined Radio (SDR) • Physical-Layer Protocol Forensics**
+
+Welcome to **Signal Research Lab** — an independent RF signal processing, wireless protocol reverse engineering, and digital communications engineering practice specializing in turning raw complex IQ baseband captures into verified, actionable intelligence.
+
+---
+
+### Core Engineering Capabilities
+* **Physical-Layer RF Forensics:** Raw IQ integrity auditing, Carrier Frequency Offset (CFO) estimation & removal, matched-filter preamble detection, and burst SNR / link-budget characterization.
+* **Protocol Reverse Engineering:** Bit-level demodulation (`2-PPM`, `OOK`, `FSK`, `BPSK/QPSK`), `CRC-24` syndrome error recovery, Compact Position Reporting (`CPR`) geolocation, and custom packet framing.
+* **Electronic Intelligence (ELINT):** Hardware crystal oscillator fingerprinting, emitter clock-drift profiling, and aerodynamic / kinematic trajectory reconstruction.
+* **High-Performance Implementation:** Rapid prototyping in **Python / NumPy** paired with low-latency **C++17** real-time DSP engines on **Linux CLI**.
+
+---
+
+### Featured Production Repositories
+
+| Project | Domain | Key Deliverables |
+| :--- | :--- | :--- |
+| [**adsb-1090mhz-rf-forensics**](https://github.com) | Aviation SIGINT / SDR | 404 CRC-24 frames, 31 aircraft, Global+Local CPR GPS radar, interactive Leaflet map & PDF case study |
+| [**transponder-elint-rf-fingerprinting**](https://github.com) | Electronic Intelligence (ELINT) | Per-emitter crystal oscillator CFO signatures (`-23.7` to `+199.8 kHz`), SNR vs. slant range & flight phase |
+| [**aviation-traffic-kinematics-analyzer**](https://github.com) | Airspace & Flight Dynamics | Specific Energy Altitude ($H_e$), climb/descent gradients (`ft/NM`), polar heading rose & channel duty cycle |
+| [**mode-s-crc24-pulse-demodulator-benchmark**](https://github.com) | Digital Comms & Coding | Live 12 MHz 2-PPM eye-diagram reconstruction & confidence-guided soft-decision CRC-24 recovery |
+| [**cpp-realtime-modes-crc24-engine**](https://github.com) | Industrial C++17 DSP | Zero-dependency `-O3` C++17 Mode-S bit slicer, `0xFFF409` CRC-24 engine & throughput benchmark |
+
+---
+
+### Technical Stack
+`Python` • `NumPy / SciPy` • `C++17` • `Linux / Bash` • `GNU Radio / RTL-SDR` • `FFT / Spectral Analysis` • `GeoJSON / Leaflet`
+
+**Direct Inquiries & Consulting:** `signalresearchlab@gmail.com` | Karachi, Pakistan
