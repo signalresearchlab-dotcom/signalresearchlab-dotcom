@@ -7,7 +7,7 @@
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background-color: #f8fafc; color: #0f172a; line-height: 1.6; }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 20px 64px; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 64px; }
     .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding: 14px 24px; border-radius: 12px; background: #ffffff; border: 1px solid #e2e8f0; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04); margin-bottom: 20px; }
     .logo { font-weight: 800; font-size: 1.08rem; letter-spacing: 0.4px; color: #0f172a; }
     .logo span { color: #0284c7; }
@@ -29,7 +29,7 @@
     .m-num { font-size: 1.45rem; font-weight: 800; color: #059669; }
     .m-txt { font-size: 0.82rem; color: #475569; margin-top: 4px; }
     h2 { font-size: 1.25rem; color: #0f172a; margin-bottom: 16px; font-weight: 700; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 16px; }
     .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 22px; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04); display: flex; flex-direction: column; justify-content: space-between; }
     .card:hover { border-color: #0284c7; transform: translateY(-2px); }
     .tag { font-size: 0.72rem; font-weight: 700; color: #0284c7; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; display: block; }
@@ -54,7 +54,7 @@
       <span class="pill">SDR • SIGINT / ELINT • RADAR &amp; SATELLITE TELEMETRY</span>
       <h1>Shahnawaz Khurram</h1>
       <div class="role">Principal RF &amp; DSP Reverse-Engineering Engineer — Signal Research Lab</div>
-      <div class="info">Karachi, Pakistan &nbsp;•&nbsp; LLB • B.Com • CIT &nbsp;•&nbsp; +92 333 2522802 &nbsp;|&nbsp; signalresearchlab@gmail.com</div>
+      <div class="info">Karachi, Pakistan &nbsp;•&nbsp; LLB • B.Com • CIT &nbsp;•&nbsp; +92 333 2522802 &nbsp;•&nbsp; signalresearchlab@gmail.com</div>
       <div class="btns">
         <a href="https://github.com/signalresearchlab-dotcom" class="btn btn-main" target="_blank">View GitHub Portfolio</a>
         <a href="https://github.com/signalresearchlab-dotcom/signalresearchlab-dotcom/blob/main/CV.md" class="btn btn-sec" target="_blank">Open Full CV (CV.md)</a>
@@ -66,14 +66,20 @@
       <div class="m-box"><div class="m-num">21.0 ns</div><div class="m-txt">ELINT Radar TOA Precision</div></div>
       <div class="m-box"><div class="m-num">39.9 dB</div><div class="m-txt">Passive Radar Clutter Cancel</div></div>
     </div>
-    <h2>Core RF, Radar &amp; Satellite Projects</h2>
+    <h2>All RF, Radar, Satellite &amp; Electronic Warfare Projects (12)</h2>
     <div class="grid">
-      <div class="card"><div><span class="tag">Passive Bistatic Radar</span><h3>PBR Low-RCS Target Forensics</h3><p>VHF illuminator ECA clutter cancellation (39.91 dB) & 2D Range-Doppler CAF detection.</p></div><a href="https://github.com/signalresearchlab-dotcom/passive-bistatic-radar-low-rcs-forensics" target="_blank">View Project →</a></div>
+      <div class="card"><div><span class="tag">Passive Bistatic Radar</span><h3>PBR Low-RCS Target Forensics</h3><p>VHF illuminator ECA clutter cancellation (39.91 dB) & 2D Range-Doppler CAF target detection.</p></div><a href="https://github.com/signalresearchlab-dotcom/passive-bistatic-radar-low-rcs-forensics" target="_blank">View Project →</a></div>
       <div class="card"><div><span class="tag">Electronic Warfare</span><h3>ELINT Radar PDW & CDIF Engine</h3><p>20 MSPS channelized STFT-CFAR receiver with 21.0 ns TOA & LFM/Barker-13/QPSK AMC.</p></div><a href="https://github.com/signalresearchlab-dotcom/elint-radar-pdw-deinterleaver" target="_blank">View Project →</a></div>
       <div class="card"><div><span class="tag">Satellite • 1537.996 MHz</span><h3>Inmarsat-D 32-MFSK Demodulator</h3><p>Sub-Hz CFO recovery (+85.38 Hz), 20.0 Hz orthogonal tone comb & 8.00 s frame sync.</p></div><a href="https://github.com/signalresearchlab-dotcom/inmarsat-d-satellite-32mfsk-decoder" target="_blank">View Project →</a></div>
       <div class="card"><div><span class="tag">Satellite Coding</span><h3>Inmarsat-D GF(2) State-Machine Codec</h3><p>Minimal-weight GF(2) generator matrix (0/480 bit errors) & RS(31,15) parity decoder.</p></div><a href="https://github.com/signalresearchlab-dotcom/inmarsat-d-gf2-state-machine-codec" target="_blank">View Project →</a></div>
       <div class="card"><div><span class="tag">Aviation • 1090 MHz</span><h3>ADS-B RF Forensics & CPR Radar</h3><p>404 CRC-24 verified frames across 31 aircraft with Global/Local CPR & Leaflet map.</p></div><a href="https://github.com/signalresearchlab-dotcom/adsb-1090mhz-rf-forensics" target="_blank">View Project →</a></div>
       <div class="card"><div><span class="tag">C++17 DSP</span><h3>Real-Time C++17 Mode-S Engine</h3><p>Zero-dependency -O3 C++17 bit slicer and 0xFFF409 CRC-24 syndrome recovery engine.</p></div><a href="https://github.com/signalresearchlab-dotcom/cpp-realtime-modes-crc24-engine" target="_blank">View Project →</a></div>
+      <div class="card"><div><span class="tag">Emitter Fingerprinting</span><h3>Transponder ELINT Oscillator Profiler</h3><p>Per-aircraft hardware crystal oscillator CFO signatures (-23.7 to +199.8 kHz) & range.</p></div><a href="https://github.com/signalresearchlab-dotcom/transponder-elint-rf-fingerprinting" target="_blank">View Project →</a></div>
+      <div class="card"><div><span class="tag">Airspace Kinematics</span><h3>Aviation Traffic & Energy Analyzer</h3><p>Specific Energy Altitude (He), climb/descent gradients (ft/NM) & polar heading rose.</p></div><a href="https://github.com/signalresearchlab-dotcom/aviation-traffic-kinematics-analyzer" target="_blank">View Project →</a></div>
+      <div class="card"><div><span class="tag">Digital Comms & Coding</span><h3>Mode-S 2-PPM Eye-Diagram Benchmark</h3><p>Live 12 MHz 2-PPM eye-diagram reconstruction & confidence-guided CRC-24 recovery.</p></div><a href="https://github.com/signalresearchlab-dotcom/mode-s-crc24-pulse-demodulator-benchmark" target="_blank">View Project →</a></div>
+      <div class="card"><div><span class="tag">Baseband Forensics</span><h3>SRL Blind IQ & Parseval Auditor</h3><p>Machine-precision Parseval energy audit (1.62e-16 error) & 41-window ENBW profiler.</p></div><a href="https://github.com/signalresearchlab-dotcom/srl-blind-iq-forensics-suite" target="_blank">View Project →</a></div>
+      <div class="card"><div><span class="tag">RF Integrity & CFO</span><h3>RF IQ Integrity & CFO Profiler</h3><p>Automated complex baseband integrity diagnostics, DC offset removal & sub-Hz CFO tracking.</p></div><a href="https://github.com/signalresearchlab-dotcom/rf-iq-signal-integrity-and-cfo-profiler" target="_blank">View Project →</a></div>
+      <div class="card"><div><span class="tag">Master SIGINT Pipeline</span><h3>6-Stage End-to-End Framework (PART A–F)</h3><p>Proprietary modular pipeline from forensic IQ intake to Galois-field state-machine extraction.</p></div><a href="https://github.com/signalresearchlab-dotcom/signalresearchlab-dotcom" target="_blank">View Project →</a></div>
     </div>
     <footer>&copy; 2026 Shahnawaz Khurram — Signal Research Lab • Karachi, Pakistan</footer>
   </div>
