@@ -2,7 +2,7 @@
 **RF & DSP Reverse-Engineering Engineer | Software-Defined Radio (SDR) • SIGINT / ELINT • Satellite & Aviation Telemetry**  
 **Organization:** Signal Research Lab (Founder & Principal RF Researcher)  
 **Location:** Karachi, Pakistan | **Mobile:** +92 333 2522802 | **Email:** signalresearchlab@gmail.com  
-**GitHub Portfolio:** `@signalresearchlab-dotcom` (`11` Public Production Repositories)
+**GitHub Portfolio:** `@signalresearchlab-dotcom` (`12` Public Production Repositories)
 
 ---
 
@@ -35,7 +35,7 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 
 **Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab**  
 *Karachi, Pakistan | 2024 – Present*
-* Architected and deployed **11 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
+* Architected and deployed **12 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
 * Established a repeatable **5-Stage Blind RF Reverse-Engineering Methodology**: Baseband IQ Audit → Sub-Hz CFO Recovery → Orthogonal Tone/Pulse Demodulation → Frame Sync & Syndrome Extraction → Automated Unit Testing & Reporting.
 
 ---
@@ -47,7 +47,8 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 4. **`transponder-elint-rf-fingerprinting`** — ELINT Emitter Profiling & Crystal Oscillator Drift Analysis.
 5. **`aviation-traffic-kinematics-analyzer`** — Airspace & Flight Dynamics Engine ($H_e$ and climb gradients).
 6. **`cpp-realtime-modes-crc24-engine`** — Industrial C++17 `-O3` Real-Time DSP Engine & Eye-Diagram Benchmarks.
-7. **`elint-radar-pdw-deinterleaver`** — Electronic Warfare `20 MSPS` Radar PDW Extractor (`21.0 ns` TOA), CDIF PRI De-interleaver & Intra-Pulse AMC.
+7. **`passive-bistatic-radar-low-rcs-forensics`** — Passive Bistatic Radar (`PBR`) ECA Clutter Suppressor (`39.9 dB`) & 2D Range-Doppler CAF Low-RCS Target Detector.
+8. **`elint-radar-pdw-deinterleaver`** — Electronic Warfare `20 MSPS` Radar PDW Extractor (`21.0 ns` TOA), CDIF PRI De-interleaver & Intra-Pulse AMC.
 8. **`srl-blind-iq-forensics-suite` & `rf-iq-signal-integrity-and-cfo-profiler`** — Baseband RF Forensics & Parseval Auditing.
 
 ---
