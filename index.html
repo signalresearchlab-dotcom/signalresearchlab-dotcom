@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signal Research Lab (SRL) | Shahnawaz Khurram — RF & DSP Reverse Engineering</title>
+  <style>
+    :root { --bg: #070d19; --card: #0f172a; --border: #1e293b; --accent: #38bdf8; --green: #10b981; --text: #e2e8f0; --muted: #94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 28px 20px 60px; }
+    .banner { width: 100%; border-radius: 12px; border: 1px solid var(--border); margin-bottom: 24px; }
+    .hero { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px; margin-bottom: 24px; }
+    .hero h1 { font-size: 1.9rem; color: #fff; margin-bottom: 6px; }
+    .subtitle { color: var(--accent); font-weight: 600; font-size: 0.98rem; margin-bottom: 12px; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-block; padding: 9px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: 0.2s; }
+    .btn-primary { background: var(--accent); color: #06101f; }
+    .btn-primary:hover { background: #7dd3fc; }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); background: #0b1222; }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 28px; }
+    .stat-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; text-align: center; }
+    .stat-val { font-size: 1.45rem; font-weight: 800; color: var(--green); }
+    .stat-lbl { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+    h2 { font-size: 1.35rem; color: #fff; margin: 26px 0 14px; border-left: 4px solid var(--accent); padding-left: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+    .card:hover { border-color: var(--accent); }
+    .tag { display: inline-block; font-size: 0.75rem; font-weight: 700; color: var(--accent); background: rgba(56,189,248,0.12); padding: 3px 8px; border-radius: 5px; margin-bottom: 8px; }
+    .card h3 { font-size: 1.05rem; color: #fff; margin-bottom: 8px; }
+    .card p { font-size: 0.88rem; color: var(--muted); margin-bottom: 14px; }
+    .card a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.88rem; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="./srl_github_banner.png" alt="Signal Research Lab Banner" class="banner" />
+    <div class="hero">
+      <h1>Signal Research Lab (SRL)</h1>
+      <div class="subtitle">RF &amp; DSP Reverse-Engineering Engineer | Software-Defined Radio (SDR) • SIGINT / ELINT • Radar &amp; Satellite Telemetry</div>
+      <div class="meta"><strong>Principal Researcher:</strong> Shahnawaz Khurram (LLB • B.Com • CIT) &nbsp;|&nbsp; Karachi, Pakistan &nbsp;|&nbsp; Mobile: +92 333 2522802 &nbsp;|&nbsp; Email: signalresearchlab@gmail.com</div>
+      <div class="btns">
+        <a href="https://github.com" class="btn btn-primary" target="_blank">GitHub Organization (12 Repos)</a>
+        <a href="https://github.com" class="btn btn-outline" target="_blank">View Executive CV (CV.md)</a>
+        <a href="mailto:signalresearchlab@gmail.com" class="btn btn-outline">Contact for Consulting / Roles</a>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat-card"><div class="stat-val">12 Public</div><div class="stat-lbl">Unit-Tested RF &amp; DSP Repositories</div></div>
+      <div class="stat-card"><div class="stat-val">0 / 480</div><div class="stat-lbl">Inmarsat-D GF(2) Tail Bit Errors</div></div>
+      <div class="stat-card"><div class="stat-val">21.0 ns</div><div class="stat-lbl">ELINT Radar TOA Precision</div></div>
+      <div class="stat-card"><div class="stat-val">39.9 dB</div><div class="stat-lbl">Passive Radar ECA Clutter Suppression</div></div>
+      <div class="stat-card"><div class="stat-val">404 Frames</div><div class="stat-lbl">Live 1090 MHz ADS-B CRC-24 Verified</div></div>
+    </div>
+
+    <h2>Flagship RF, Radar, Satellite &amp; Electronic Warfare Systems</h2>
+    <div class="grid">
+      <div class="card"><div><span class="tag">PASSIVE BISTATIC RADAR</span><h3>Passive Bistatic Radar (PBR) Low-RCS Forensics</h3><p>VHF Illuminator ECA least-squares clutter cancellation (39.91 dB suppression) &amp; 2D Range-Doppler CAF target detection (0.0 m range error).</p></div><a href="https://github.com" target="_blank">Inspect Repository &amp; Dashboard →</a></div>
+      <div class="card"><div><span class="tag">ELECTRONIC WARFARE / ELINT</span><h3>ELINT Radar PDW Extractor &amp; CDIF De-interleaver</h3><p>Wideband 20 MSPS channelized STFT-CFAR receiver with Cross-Channel NMS (21.0 ns TOA), CDIF PRI harmonics &amp; LFM/Barker-13/QPSK AMC.</p></div><a href="https://github.com" target="_blank">Inspect Repository &amp; Dashboard →</a></div>
+      <div class="card"><div><span class="tag">SATELLITE SIGINT • 1537.996 MHz</span><h3>Inmarsat-D / D+ L-Band 32-MFSK Demodulator</h3><p>Sub-Hz CFO recovery (+85.38 Hz), 20.0 Hz orthogonal 32-MFSK tone grid at 4.0 sym/s (33.25 dB median SNR) &amp; 8.00 s frame synchronization.</p></div><a href="https://github.com" target="_blank">Inspect Repository &amp; Dashboard →</a></div>
+      <div class="card"><div><span class="tag">SATELLITE CODING THEORY</span><h3>Inmarsat-D GF(2) State-Machine &amp; RS(31,15) Codec</h3><p>Minimal-weight GF(2) affine generator matrix (0/480 bit errors across 6 frames), GF(2^5) Reed-Solomon syndromes &amp; automated CI tests.</p></div><a href="https://github.com" target="_blank">Inspect Repository &amp; Diagrams →</a></div>
+      <div class="card"><div><span class="tag">AVIATION SIGINT • 1090 MHz</span><h3>ADS-B 1090 MHz RF Forensics &amp; CPR Radar</h3><p>End-to-end 2-PPM demodulator decoding 404 CRC-24 verified frames across 31 live aircraft with Global/Local CPR geolocation &amp; Leaflet map.</p></div><a href="https://github.com" target="_blank">Inspect Repository &amp; Map →</a></div>
+      <div class="card"><div><span class="tag">INDUSTRIAL C++17 DSP</span><h3>Real-Time C++17 Mode-S &amp; CRC-24 Engine</h3><p>Zero-dependency -O3 C++17 physical-layer bit slicer and 0xFFF409 CRC-24 syndrome error-recovery engine for high-throughput SDR pipelines.</p></div><a href="https://github.com" target="_blank">Inspect C++17 Source →</a></div>
+      <div class="card"><div><span class="tag">EMITTER FINGERPRINTING</span><h3>Transponder ELINT Oscillator Fingerprinting</h3><p>Per-aircraft hardware crystal oscillator CFO profiling (-23.7 kHz to +199.8 kHz) and slant-range link-budget characterization.</p></div><a href="https://github.com" target="_blank">Inspect ELINT Forensics →</a></div>
+      <div class="card"><div><span class="tag">BASEBAND SPECTRAL FORENSICS</span><h3>SRL Blind IQ &amp; Parseval Spectral Auditor</h3><p>Machine-precision Parseval energy audit (1.62e-16 error), adaptive noise-floor burst gating &amp; 41-window ENBW spectral leakage profiler.</p></div><a href="https://github.com" target="_blank">Inspect Spectral Suite →</a></div>
+    </div>
+
+    <footer>
+      Copyright &copy; 2026 Shahnawaz Khurram — Signal Research Lab (Karachi, Pakistan). All Rights Reserved.
+    </footer>
+  </div>
+</body>
+</html>
