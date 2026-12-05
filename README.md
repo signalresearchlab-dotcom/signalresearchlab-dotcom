@@ -1,4 +1,5 @@
-![Signal Research Lab Banner](https://githubusercontent.com)
+![Signal Research Lab Banner](./srl_github_banner.png)
+
 
 
 
