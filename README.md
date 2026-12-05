@@ -33,6 +33,7 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 | [**mode-s-crc24-pulse-demodulator-benchmark**](https://github.com) | Digital Comms & Coding | Live 12 MHz 2-PPM eye-diagram reconstruction & confidence-guided soft-decision CRC-24 recovery |
 | [**cpp-realtime-modes-crc24-engine**](https://github.com) | Industrial C++17 DSP | Zero-dependency `-O3` C++17 Mode-S bit slicer, `0xFFF409` CRC-24 engine & throughput benchmark |
 | [**inmarsat-d-satellite-32mfsk-decoder**](https://github.com) | Satellite SIGINT / L-Band | 1537.996 MHz Inmarsat-D 32-MFSK (20 Hz grid, 4 sym/s), 160-bit frame sync & GF(2) state-machine decoder |
+| [**inmarsat-d-gf2-state-machine-codec**](https://github.com) | Satellite Coding Theory | Inmarsat-D GF(2) affine generator codec (0/480 bit errors), RS(31,15) GF(32) engine & unit tests |
 | srl-blind-iq-forensics-suite | Baseband RF Forensics | Blind IQ envelope burst gating, sub-Hz CFO centering & Parseval/ENBW spectral leakage suite |
 
 ---
