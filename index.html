@@ -3,49 +3,125 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Signal Research Lab (SRL) | Shahnawaz Khurram — RF & DSP Reverse Engineering</title>
+  <title>Signal Research Lab | Shahnawaz Khurram — RF, Radar &amp; SIGINT Engineering</title>
   <style>
-    :root { --bg: #070d19; --card: #0f172a; --border: #1e293b; --accent: #38bdf8; --green: #10b981; --text: #e2e8f0; --muted: #94a3b8; }
+    :root {
+      --bg: #040812; --bg2: #0a1122; --card: #0f172a; --border: #1e293b;
+      --accent: #38bdf8; --accent2: #818cf8; --green: #10b981; --amber: #f59e0b;
+      --text: #f1f5f9; --muted: #94a3b8;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 28px 20px 60px; }
-    .banner { width: 100%; border-radius: 12px; border: 1px solid var(--border); margin-bottom: 24px; }
-    .hero { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px; margin-bottom: 24px; }
-    .hero h1 { font-size: 1.9rem; color: #fff; margin-bottom: 6px; }
-    .subtitle { color: var(--accent); font-weight: 600; font-size: 0.98rem; margin-bottom: 12px; }
-    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; }
-    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
-    .btn { display: inline-block; padding: 9px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: 0.2s; }
-    .btn-primary { background: var(--accent); color: #06101f; }
-    .btn-primary:hover { background: #7dd3fc; }
-    .btn-outline { border: 1px solid var(--border); color: var(--text); background: #0b1222; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #0f1f3d 0%, var(--bg) 45%);
+      color: var(--text); line-height: 1.65;
+    }
+    nav {
+      position: sticky; top: 0; z-index: 50; background: rgba(4, 8, 18, 0.88);
+      backdrop-filter: blur(12px); border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1180px; margin: 0 auto; padding: 14px 20px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    }
+    .brand { font-weight: 800; font-size: 1.05rem; color: #fff; letter-spacing: 0.4px; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; gap: 18px; align-items: center; font-size: 0.88rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; transition: 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+    .container { max-width: 1180px; margin: 0 auto; padding: 28px 20px 70px; }
+    .banner-wrap { position: relative; border-radius: 14px; overflow: hidden; border: 1px solid var(--border); margin-bottom: 26px; box-shadow: 0 20px 45px rgba(0,0,0,0.55); }
+    .banner-wrap img { width: 100%; display: block; }
+    .hero {
+      background: linear-gradient(145deg, rgba(15,23,42,0.95), rgba(10,17,34,0.95));
+      border: 1px solid var(--border); border-radius: 14px; padding: 32px; margin-bottom: 28px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.4);
+    }
+    .badge-live {
+      display: inline-flex; align-items: center; gap: 8px; font-size: 0.78rem; font-weight: 700;
+      color: var(--green); background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.3);
+      padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    .dot { width: 8px; height: 8px; background: var(--green); border-radius: 50%; }
+    .hero h1 { font-size: 2.15rem; color: #fff; letter-spacing: -0.4px; margin-bottom: 8px; }
+    .subtitle { color: var(--accent); font-weight: 600; font-size: 1.02rem; margin-bottom: 12px; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 22px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.9rem; transition: 0.2s; }
+    .btn-primary { background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #040812; }
+    .btn-primary:hover { opacity: 0.92; transform: translateY(-1px); }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); background: var(--bg2); }
     .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
-    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-bottom: 28px; }
-    .stat-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; text-align: center; }
-    .stat-val { font-size: 1.45rem; font-weight: 800; color: var(--green); }
-    .stat-lbl { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
-    h2 { font-size: 1.35rem; color: #fff; margin: 26px 0 14px; border-left: 4px solid var(--accent); padding-left: 12px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
-    .card:hover { border-color: var(--accent); }
-    .tag { display: inline-block; font-size: 0.75rem; font-weight: 700; color: var(--accent); background: rgba(56,189,248,0.12); padding: 3px 8px; border-radius: 5px; margin-bottom: 8px; }
-    .card h3 { font-size: 1.05rem; color: #fff; margin-bottom: 8px; }
-    .card p { font-size: 0.88rem; color: var(--muted); margin-bottom: 14px; }
-    .card a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.88rem; }
-    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 36px; }
+    .stat-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; text-align: center;
+      transition: 0.2s;
+    }
+    .stat-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .stat-val { font-size: 1.55rem; font-weight: 800; color: var(--green); }
+    .stat-lbl { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+    .section-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin: 34px 0 18px; }
+    h2 { font-size: 1.4rem; color: #fff; border-left: 4px solid var(--accent); padding-left: 12px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .f-btn {
+      background: var(--card); border: 1px solid var(--border); color: var(--muted);
+      padding: 6px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: 0.2s;
+    }
+    .f-btn.active, .f-btn:hover { background: rgba(56,189,248,0.16); border-color: var(--accent); color: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px;
+      display: flex; flex-direction: column; justify-content: space-between; transition: 0.22s;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,0.45); }
+    .tag {
+      display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.4px;
+      color: var(--accent); background: rgba(56,189,248,0.12); padding: 4px 10px; border-radius: 6px; margin-bottom: 10px;
+    }
+    .card h3 { font-size: 1.08rem; color: #fff; margin-bottom: 8px; }
+    .card p { font-size: 0.88rem; color: var(--muted); margin-bottom: 16px; }
+    .card a { color: var(--accent); text-decoration: none; font-weight: 700; font-size: 0.88rem; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; margin-top: 14px; }
+    .gal-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    .gal-card img { width: 100%; display: block; border-bottom: 1px solid var(--border); }
+    .gal-cap { padding: 14px 16px; font-size: 0.86rem; color: var(--muted); }
+    .gal-cap strong { color: #fff; display: block; margin-bottom: 4px; }
+    .pipeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 14px; }
+    .step { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .step-id { color: var(--amber); font-weight: 800; font-size: 0.78rem; margin-bottom: 4px; }
+    .step-t { color: #fff; font-weight: 700; font-size: 0.92rem; margin-bottom: 4px; }
+    .step-d { color: var(--muted); font-size: 0.8rem; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--border); }
   </style>
 </head>
 <body>
+  <nav>
+    <div class="nav-inner">
+      <div class="brand">SIGNAL <span>RESEARCH LAB</span></div>
+      <div class="nav-links">
+        <a href="#systems">Systems (12)</a>
+        <a href="#dashboards">Live Dashboards</a>
+        <a href="#pipeline">6-Stage Architecture</a>
+        <a href="https://github.com/signalresearchlab-dotcom/signalresearchlab-dotcom/blob/main/CV.md" target="_blank">Executive CV</a>
+        <a href="https://github.com/signalresearchlab-dotcom" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </nav>
+
   <div class="container">
-    <img src="./srl_github_banner.png" alt="Signal Research Lab Banner" class="banner" />
+    <div class="banner-wrap">
+      <img src="./srl_github_banner.png" alt="Signal Research Lab Banner" />
+    </div>
+
     <div class="hero">
-      <h1>Signal Research Lab (SRL)</h1>
-      <div class="subtitle">RF &amp; DSP Reverse-Engineering Engineer | Software-Defined Radio (SDR) • SIGINT / ELINT • Radar &amp; Satellite Telemetry</div>
-      <div class="meta"><strong>Principal Researcher:</strong> Shahnawaz Khurram (LLB • B.Com • CIT) &nbsp;|&nbsp; Karachi, Pakistan &nbsp;|&nbsp; Mobile: +92 333 2522802 &nbsp;|&nbsp; Email: signalresearchlab@gmail.com</div>
+      <div class="badge-live"><span class="dot"></span> AVAILABLE FOR RF / DSP, RADAR &amp; SIGINT ENGINEERING ROLES</div>
+      <h1>Shahnawaz Khurram</h1>
+      <div class="subtitle">Principal RF &amp; DSP Reverse-Engineering Engineer | Software-Defined Radio (SDR) • SIGINT / ELINT • Radar &amp; Satellite Telemetry</div>
+      <div class="meta"><strong>Founder, Signal Research Lab</strong> (Karachi, Pakistan) &nbsp;|&nbsp; Credentials: <strong>LLB • B.Com • CIT</strong> &nbsp;|&nbsp; Mobile: <strong>+92 333 2522802</strong> &nbsp;|&nbsp; Email: <strong>signalresearchlab@gmail.com</strong></div>
       <div class="btns">
-        <a href="https://github.com" class="btn btn-primary" target="_blank">GitHub Organization (12 Repos)</a>
-        <a href="https://github.com" class="btn btn-outline" target="_blank">View Executive CV (CV.md)</a>
-        <a href="mailto:signalresearchlab@gmail.com" class="btn btn-outline">Contact for Consulting / Roles</a>
+        <a href="https://github.com/signalresearchlab-dotcom" class="btn btn-primary" target="_blank">Explore All 12 GitHub Repositories</a>
+        <a href="https://github.com/signalresearchlab-dotcom/signalresearchlab-dotcom/blob/main/CV.md" class="btn btn-outline" target="_blank">View Full Executive CV (CV.md)</a>
+        <a href="mailto:signalresearchlab@gmail.com" class="btn btn-outline">Direct Inquiry / Consulting</a>
       </div>
     </div>
 
@@ -57,21 +133,60 @@
       <div class="stat-card"><div class="stat-val">404 Frames</div><div class="stat-lbl">Live 1090 MHz ADS-B CRC-24 Verified</div></div>
     </div>
 
-    <h2>Flagship RF, Radar, Satellite &amp; Electronic Warfare Systems</h2>
-    <div class="grid">
-      <div class="card"><div><span class="tag">PASSIVE BISTATIC RADAR</span><h3>Passive Bistatic Radar (PBR) Low-RCS Forensics</h3><p>VHF Illuminator ECA least-squares clutter cancellation (39.91 dB suppression) &amp; 2D Range-Doppler CAF target detection (0.0 m range error).</p></div><a href="https://github.com" target="_blank">Inspect Repository &amp; Dashboard →</a></div>
-      <div class="card"><div><span class="tag">ELECTRONIC WARFARE / ELINT</span><h3>ELINT Radar PDW Extractor &amp; CDIF De-interleaver</h3><p>Wideband 20 MSPS channelized STFT-CFAR receiver with Cross-Channel NMS (21.0 ns TOA), CDIF PRI harmonics &amp; LFM/Barker-13/QPSK AMC.</p></div><a href="https://github.com" target="_blank">Inspect Repository &amp; Dashboard →</a></div>
-      <div class="card"><div><span class="tag">SATELLITE SIGINT • 1537.996 MHz</span><h3>Inmarsat-D / D+ L-Band 32-MFSK Demodulator</h3><p>Sub-Hz CFO recovery (+85.38 Hz), 20.0 Hz orthogonal 32-MFSK tone grid at 4.0 sym/s (33.25 dB median SNR) &amp; 8.00 s frame synchronization.</p></div><a href="https://github.com" target="_blank">Inspect Repository &amp; Dashboard →</a></div>
-      <div class="card"><div><span class="tag">SATELLITE CODING THEORY</span><h3>Inmarsat-D GF(2) State-Machine &amp; RS(31,15) Codec</h3><p>Minimal-weight GF(2) affine generator matrix (0/480 bit errors across 6 frames), GF(2^5) Reed-Solomon syndromes &amp; automated CI tests.</p></div><a href="https://github.com" target="_blank">Inspect Repository &amp; Diagrams →</a></div>
-      <div class="card"><div><span class="tag">AVIATION SIGINT • 1090 MHz</span><h3>ADS-B 1090 MHz RF Forensics &amp; CPR Radar</h3><p>End-to-end 2-PPM demodulator decoding 404 CRC-24 verified frames across 31 live aircraft with Global/Local CPR geolocation &amp; Leaflet map.</p></div><a href="https://github.com" target="_blank">Inspect Repository &amp; Map →</a></div>
-      <div class="card"><div><span class="tag">INDUSTRIAL C++17 DSP</span><h3>Real-Time C++17 Mode-S &amp; CRC-24 Engine</h3><p>Zero-dependency -O3 C++17 physical-layer bit slicer and 0xFFF409 CRC-24 syndrome error-recovery engine for high-throughput SDR pipelines.</p></div><a href="https://github.com" target="_blank">Inspect C++17 Source →</a></div>
-      <div class="card"><div><span class="tag">EMITTER FINGERPRINTING</span><h3>Transponder ELINT Oscillator Fingerprinting</h3><p>Per-aircraft hardware crystal oscillator CFO profiling (-23.7 kHz to +199.8 kHz) and slant-range link-budget characterization.</p></div><a href="https://github.com" target="_blank">Inspect ELINT Forensics →</a></div>
-      <div class="card"><div><span class="tag">BASEBAND SPECTRAL FORENSICS</span><h3>SRL Blind IQ &amp; Parseval Spectral Auditor</h3><p>Machine-precision Parseval energy audit (1.62e-16 error), adaptive noise-floor burst gating &amp; 41-window ENBW spectral leakage profiler.</p></div><a href="https://github.com" target="_blank">Inspect Spectral Suite →</a></div>
+    <div class="section-head" id="systems">
+      <h2>Production RF, Radar, Satellite &amp; Electronic Warfare Systems</h2>
+      <div class="filters">
+        <button class="f-btn active" onclick="filterCards('all', this)">All Systems</button>
+        <button class="f-btn" onclick="filterCards('radar', this)">Radar &amp; EW</button>
+        <button class="f-btn" onclick="filterCards('sat', this)">Satellite SIGINT</button>
+        <button class="f-btn" onclick="filterCards('air', this)">Aviation &amp; ELINT</button>
+        <button class="f-btn" onclick="filterCards('dsp', this)">C++17 &amp; Baseband DSP</button>
+      </div>
     </div>
 
-    <footer>
-      Copyright &copy; 2026 Shahnawaz Khurram — Signal Research Lab (Karachi, Pakistan). All Rights Reserved.
-    </footer>
-  </div>
-</body>
-</html>
+    <div class="grid" id="cardGrid">
+
+PASSIVE BISTATIC RADARPassive Bistatic Radar (PBR) Low-RCS ForensicsVHF Illuminator ECA least-squares clutter cancellation (39.91 dB suppression) & 2D Range-Doppler CAF low-RCS target detector (0.0 m range error).Inspect Repository & CAF Dashboard →
+ELECTRONIC WARFARE / ELINTELINT Radar PDW Extractor & CDIF De-interleaverWideband 20 MSPS channelized STFT-CFAR receiver with Cross-Channel NMS (21.0 ns TOA), CDIF PRI harmonics & LFM/Barker-13/QPSK AMC.Inspect Repository & EW Dashboard →
+SATELLITE SIGINT • 1537.996 MHzInmarsat-D / D+ L-Band 32-MFSK DemodulatorSub-Hz CFO recovery (+85.38 Hz), 20.0 Hz orthogonal 32-MFSK tone grid at 4.0 sym/s (33.25 dB median SNR) & 8.00 s frame synchronization.Inspect Repository & Dashboard →
+SATELLITE CODING THEORYInmarsat-D GF(2) State-Machine & RS(31,15) CodecMinimal-weight GF(2) affine generator matrix (0/480 bit errors across 6 frames), GF(2^5) Reed-Solomon syndromes & automated CI tests.Inspect Repository & Diagrams →
+AVIATION SIGINT • 1090 MHzADS-B 1090 MHz RF Forensics & CPR RadarEnd-to-end 2-PPM demodulator decoding 404 CRC-24 verified frames across 31 live aircraft with Global/Local CPR geolocation & Leaflet map.Inspect Repository & Map →
+INDUSTRIAL C++17 DSPReal-Time C++17 Mode-S & CRC-24 EngineZero-dependency -O3 C++17 physical-layer bit slicer and 0xFFF409 CRC-24 syndrome error-recovery engine for high-throughput SDR pipelines.Inspect C++17 Source →
+EMITTER FINGERPRINTINGTransponder ELINT Oscillator FingerprintingPer-aircraft hardware crystal oscillator CFO profiling (-23.7 kHz to +199.8 kHz) and slant-range link-budget characterization.Inspect ELINT Forensics →
+BASEBAND SPECTRAL FORENSICSSRL Blind IQ & Parseval Spectral AuditorMachine-precision Parseval energy audit (1.62e-16 error), adaptive noise-floor burst gating & 41-window ENBW spectral leakage profiler.Inspect Spectral Suite →
+Verified Diagnostic & Forensics Dashboards
+
+
+
+
+Passive Bistatic Radar (PBR) Range-Doppler CAF39.91 dB ECA clutter cancellation lifting a -38 dB low-RCS target to 55.69 dB CAF SNR (0.0 m range error).
+
+
+
+Electronic Warfare PDW & CDIF PRI De-interleaverChannelized 20 MSPS receiver separating LFM Chirp, Barker-13, and QPSK emitters at 21.0 ns TOA accuracy.
+
+
+
+Inmarsat-D / D+ (1537.996 MHz) L-Band Telemetry30 active orthogonal channels locked on a 20.0 Hz 32-MFSK comb at 33.25 dB median per-tone SNR.
+
+Proprietary 6-Stage SIGINT & DSP Architecture (PART-A → PART-F)
+
+
+PART-AEvidence IntakeForensic IQ validation and SHA-256 chain-of-custody tracking.
+PART-BPre-DemodulationSub-Hz CFO recovery, I/Q balancing, and adaptive CFAR burst gating.
+PART-CDemod ReadinessBaud estimation, matched filtering, and link-budget SNR analysis.
+PART-DMulti-Domain DemodCoherent/non-coherent FSK, 2-PPM, PSK, and OOK engines.
+PART-EDigital RecoverySymbol timing, soft-decision slicing, and frame synchronization.
+PART-FProtocol ForensicsGalois-field parity solvers and state-machine closure.
+Copyright © 2026 Shahnawaz Khurram — Signal Research Lab (Karachi, Pakistan). All Rights Reserved.
+
+function filterCards(cat, btn) {
+document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+btn.classList.add('active');
+document.querySelectorAll('#cardGrid .card').forEach(c => {
+c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none';
+});
+}
+
+
+
