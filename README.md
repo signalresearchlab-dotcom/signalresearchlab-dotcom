@@ -11,6 +11,8 @@
 
 **SIGINT • ELINT • FISINT • Software-Defined Radio (SDR) • Physical-Layer Protocol Forensics**
 
+**Principal RF & DSP Reverse-Engineering Engineer:** **Shahnawaz Khurram** (`LLB • B.Com • CIT`) — Karachi, Pakistan | Mobile: `+92 333 2522802` | [**View Full Executive CV (`CV.md`)**](https://github.com)
+
 Welcome to **Signal Research Lab** — an independent RF signal processing, wireless protocol reverse engineering, and digital communications engineering practice specializing in turning raw complex IQ baseband captures into verified, actionable intelligence.
 
 ---
