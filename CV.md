@@ -2,32 +2,57 @@
 **RF & DSP Reverse-Engineering Engineer | Software-Defined Radio (SDR) • SIGINT / ELINT • Satellite & Aviation Telemetry**  
 **Organization:** Signal Research Lab (Founder & Principal RF Researcher)  
 **Location:** Karachi, Pakistan | **Mobile:** +92 333 2522802 | **Email:** signalresearchlab@gmail.com  
-**GitHub Portfolio:** `@signalresearchlab-dotcom`
+**GitHub Portfolio:** `@signalresearchlab-dotcom` (`10` Public Production Repositories)
 
 ---
 
 ### EXECUTIVE SUMMARY
-Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineering Engineer** and **Founder of Signal Research Lab**, specializing in transforming raw complex IQ baseband captures into verified, actionable intelligence across **Geostationary L-Band Satellite (`1537.996 MHz Inmarsat-D/D+`)** and **Aviation (`1090 MHz Mode-S / ADS-B`)** domains.
+Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineering Engineer** and **Founder of Signal Research Lab**, specializing in transforming raw complex IQ baseband captures into verified intelligence across **Geostationary L-Band Satellite (`1537.996 MHz Inmarsat-D/D+`)** and **Aviation (`1090 MHz Mode-S / ADS-B`)** domains. Capabilities include blind Carrier Frequency Offset (CFO) recovery, multi-tone MFSK/2-PPM demodulation, Galois-field (`GF(2)` / `GF(2^5)`) and Reed-Solomon forensics, hardware crystal oscillator fingerprinting, and zero-dependency **C++17** / **Python** real-time DSP. Combines technical execution with formal credentials (**LLB, B.Com, CIT**), bringing discipline in audit traceability and spectrum compliance.
+
+---
+
+### QUANTIFIED ENGINEERING BENCHMARKS (LIVE CAPTURE VERIFIED)
+
+| Domain & Signal | Key Engineering Achievement | Verified Metric |
+| :--- | :--- | :--- |
+| **L-Band Satellite (`1537.996 MHz`)** | Blind CFO recovery & 32-MFSK (`20.0 Hz` grid) demodulation | **`+85.38 Hz` CFO removed • `33.25 dB` median SNR** |
+| **Satellite Coding Theory** | Minimal-weight `GF(2)` affine generator matrix across 6 frames | **`0 / 480` tail bit errors (`100%` closure)** |
+| **Aviation SIGINT (`1090 MHz`)** | Mode-S / ADS-B `2-PPM` demodulation, CRC-24 & CPR geolocation | **`404` CRC-24 frames • `31` live aircraft tracked** |
+| **Electronic Intelligence (ELINT)** | Per-transponder hardware crystal oscillator CFO signature profiling | **`-23.7 kHz` to `+199.8 kHz` emitter drift span** |
+| **Baseband Spectral Forensics** | Machine-precision Parseval energy audit & 41-window ENBW profiling | **`1.62e-16` relative energy conservation error** |
 
 ---
 
 ### CORE TECHNICAL & ENGINEERING COMPETENCIES
-* **RF & Baseband DSP:** Complex IQ Integrity Auditing, Sub-Hz CFO Estimation & Removal, Parseval-Verified Spectral Analysis, Welch PSD, Adaptive Noise-Floor Burst Segmentation.
-* **Modulation & Channel Coding:** 32-MFSK, 2-PPM, GMSK, Reed-Solomon `RS(31,15)` over `GF(2^5)`, Mode-S CRC-24 (`0xFFF409`) Syndrome Recovery.
-* **SIGINT / ELINT & Telemetry:** Inmarsat-D / D+ Downlink Forensics, ADS-B Extended Squitter (`DF17/18`), Global & Local CPR Geolocation, Hardware Crystal Oscillator Fingerprinting.
-* **Software & Systems:** Python (`NumPy`, `SciPy`, `Matplotlib`), Modern C++17 (`-O3` zero-dependency real-time DSP), Linux CLI / Bash Automation, GNU Radio, RTL-SDR, Git / GitHub.
+* **RF & Baseband DSP:** Complex IQ Integrity Auditing (`cf32`, `cu8`, `cs16`), Sub-Hz CFO Estimation & Removal, Parseval-Verified Spectral Analysis, Welch PSD, Adaptive Noise-Floor Burst Segmentation, Matched-Filter Preamble Correlation.
+* **Modulation & Channel Coding:** 32-MFSK, 2-PPM, GMSK, Reed-Solomon `RS(31,15)` over `GF(2^5)`, Minimal-Weight `GF(2)` Affine Generator & Parity-Check Forensics, Mode-S CRC-24 (`0xFFF409`) Syndrome Recovery.
+* **SIGINT / ELINT & Telemetry:** Inmarsat-D / D+ Downlink Forensics, ADS-B Extended Squitter (`DF17/18`), Global & Local Compact Position Reporting (CPR) Geolocation, Hardware Crystal Oscillator Fingerprinting, Flight Kinematics ($H_e$).
+* **Software & Systems:** Python (`NumPy`, `SciPy`, `Matplotlib`), Modern C++17 (`-O3` zero-dependency real-time DSP), Linux CLI / Bash Automation, GNU Radio, RTL-SDR, Automated Unit Testing, Git / GitHub, Leaflet / GeoJSON Visualization.
 
 ---
 
-### INDUSTRIAL EXPERIENCE & FEATURED PROJECTS (`@signalresearchlab-dotcom`)
-* **Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab** (2024 – Present): Architected and deployed 10 open-source, unit-tested RF/DSP & SIGINT production repositories covering satellite communications, aviation surveillance, and real-time C++17 signal processing.
-* **Inmarsat-D / D+ (`1537.996 MHz`) L-Band Satellite 32-MFSK Demodulator & GF(2) State-Machine Codec:** Recovered baseband CFO on live geostationary L-Band captures and reverse-engineered framing structures with automated unit tests.
-* **ADS-B (`1090 MHz`) RF Forensics & CPR Geolocation:** Built an end-to-end Mode-S / ADS-B receiver pipeline decoding CRC-24 verified frames across live aircraft with interactive Leaflet radar visualization.
-* **Real-Time C++17 Mode-S Bit Slicer & Soft-Decision CRC-24 Engine:** Engineered a zero-dependency `-O3` C++17 DSP engine for high-throughput bit slicing and error detection benchmarked against live IQ eye diagrams.
+### INDUSTRIAL EXPERIENCE & RESEARCH LEADERSHIP
+
+**Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab**  
+*Karachi, Pakistan | 2024 – Present*
+* Architected and deployed **10 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
+* Established a repeatable **5-Stage Blind RF Reverse-Engineering Methodology**: Baseband IQ Audit → Sub-Hz CFO Recovery → Orthogonal Tone/Pulse Demodulation → Frame Sync & Syndrome Extraction → Automated Unit Testing & Reporting.
 
 ---
 
-### EDUCATION & CREDENTIALS
-* **Bachelor of Laws (LLB)** — Legal & Regulatory Governance, Technical Documentation & Compliance
-* **Bachelor of Commerce (B.Com)** — Quantitative Analysis, Operations & Commercial Management
-* **Certificate in Information Technology (CIT)** — Computer Systems, Networking & Linux CLI Administration
+### FEATURED PRODUCTION REPOSITORIES (`@signalresearchlab-dotcom`)
+1. **`inmarsat-d-satellite-32mfsk-decoder`** — L-Band Satellite (`1537.996 MHz`) 32-MFSK Demodulator (`231/231` symbols locked).
+2. **`inmarsat-d-gf2-state-machine-codec`** — Satellite `GF(2)` State-Machine Codec & `RS(31,15)` Engine (`0/80` bit errors).
+3. **`adsb-1090mhz-rf-forensics`** — Aviation SIGINT, CRC-24 Decoder & CPR Interactive Leaflet Radar (`31` aircraft).
+4. **`transponder-elint-rf-fingerprinting`** — ELINT Emitter Profiling & Crystal Oscillator Drift Analysis.
+5. **`aviation-traffic-kinematics-analyzer`** — Airspace & Flight Dynamics Engine ($H_e$ and climb gradients).
+6. **`cpp-realtime-modes-crc24-engine`** — Industrial C++17 `-O3` Real-Time DSP Engine & Eye-Diagram Benchmarks.
+7. **`srl-blind-iq-forensics-suite` & `rf-iq-signal-integrity-and-cfo-profiler`** — Baseband RF Forensics & Parseval Auditing.
+
+---
+
+### EDUCATION, CREDENTIALS & CORE STRENGTHS
+* **Bachelor of Laws (LLB)** — Legal & Regulatory Governance, RF Spectrum Compliance Awareness & Audit Documentation.
+* **Bachelor of Commerce (B.Com)** — Quantitative Data Analysis, Project Operations & Commercial Management.
+* **Certificate in Information Technology (CIT)** — Computer Systems Architecture, Networking & Linux CLI Administration.
+* **Languages:** English (Technical & Legal Fluency), Urdu (Native).
