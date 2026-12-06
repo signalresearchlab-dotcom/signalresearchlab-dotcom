@@ -2,7 +2,7 @@
 **RF & DSP Reverse-Engineering Engineer | Software-Defined Radio (SDR) • SIGINT / ELINT • Satellite & Aviation Telemetry**  
 **Organization:** Signal Research Lab (Founder & Principal RF Researcher)  
 **Location:** Karachi, Pakistan | **Mobile:** +92 333 2522802 | **Email:** signalresearchlab@gmail.com  
-**GitHub Portfolio:** `@signalresearchlab-dotcom` (`20` Public Production Repositories)
+**GitHub Portfolio:** `@signalresearchlab-dotcom` (`21` Public Production Repositories)
 
 ---
 
@@ -35,7 +35,7 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 
 **Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab**  
 *Karachi, Pakistan | 2024 – Present*
-* Architected and deployed **20 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
+* Architected and deployed **21 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
 * Established a repeatable **5-Stage Blind RF Reverse-Engineering Methodology**: Baseband IQ Audit → Sub-Hz CFO Recovery → Orthogonal Tone/Pulse Demodulation → Frame Sync & Syndrome Extraction → Automated Unit Testing & Reporting.
 
 ---
@@ -47,7 +47,8 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 4. **`transponder-elint-rf-fingerprinting`** — ELINT Emitter Profiling & Crystal Oscillator Drift Analysis.
 5. **`aviation-traffic-kinematics-analyzer`** — Airspace & Flight Dynamics Engine ($H_e$ and climb gradients).
 6. **`cpp-realtime-modes-crc24-engine`** — Industrial C++17 `-O3` Real-Time DSP Engine & Eye-Diagram Benchmarks.
-7. **`rf-smith-chart-impedance-matching-analyzer`** — Microwave & RF Smith Chart Conjugate Impedance Matching & `S11/S21` VNA Analyzer (`VSWR 1.00` at `2.45 GHz`).
+7. **`noaa-apt-vhf-satellite-iq-forensics`** — NOAA APT (`137 MHz`) VHF Weather Satellite IQ Reverse Engineering (`-19.52 Hz/s` LEO Doppler, `2400.88 Hz` AM Hilbert demod & Dual Sync-A/B `r = 0.9432` image decommutation).
+8. **`rf-smith-chart-impedance-matching-analyzer`** — Microwave & RF Smith Chart Conjugate Impedance Matching & `S11/S21` VNA Analyzer (`VSWR 1.00` at `2.45 GHz`).
 8. **`analog-rf-frontend-cascade-analyzer`** — Analog RF Front-End Cascade Analyzer (`2.94 dB` Friis NF, `-3.02 dBm` IIP3, `72.03 dB` SFDR & two-tone IMD3 spectrum).
 8. **`rf-music-aoa-direction-finding-engine`** — Multi-Antenna Phase-Interferometer & `MUSIC` Super-Resolution AoA Direction-Finding Engine (`0.0°` sub-Rayleigh bearing error).
 8. **`maritime-ais-vhf-gmsk-vessel-tracker`** — Maritime AIS (`161.975 MHz`) `9600 bps` GMSK Demodulator, HDLC CRC-16 Decoder & Coastal Vessel Radar (`6/6` CRC-valid vessels).
