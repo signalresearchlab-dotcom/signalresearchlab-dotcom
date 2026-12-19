@@ -29,6 +29,7 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 
 | Project | Domain | Key Deliverables |
 | :--- | :--- | :--- |
+| [**mimo-ofdm-channel-estimation-and-mmse-precoding-bench**](https://github.com/signalresearchlab-dotcom/mimo-ofdm-channel-estimation-and-mmse-precoding-bench) | 5G/6G MIMO-OFDM | `4x4` Bayesian MMSE channel estimation (`+6.79 dB` gain) & closed-loop SVD `16-QAM` precoding (`5/5 pytest`) |
 | [**sar-range-doppler-pga-autofocus-engine**](https://github.com/signalresearchlab-dotcom/sar-range-doppler-pga-autofocus-engine) | Airborne Radar / SAR | X-Band (`9.65 GHz`) 2D SAR Range-Doppler RCMC & blind Phase Gradient Autofocus (`PGA`, `5/5 pytest`) |
 | [**uwb-ieee802154z-hrp-ranging-forensics**](https://github.com/signalresearchlab-dotcom/uwb-ieee802154z-hrp-ranging-forensics) | Secure UWB / Automotive | IEEE 802.15.4z HRP First-Path CIR (`8.08 cm` error), cryptographic STS anti-spoofing & DS-TWR (`5/5 pytest`) |
 | [**rf-pa-dpd-and-iq-imbalance-calibration-bench**](https://github.com/signalresearchlab-dotcom/rf-pa-dpd-and-iq-imbalance-calibration-bench) | RF Transceiver / DPD | Memory-Polynomial DPD (`K=5, M=3`) & widely-linear I/Q calibration for `64-QAM OFDM` (`1.23%` EVM, `5/5 pytest`) |
