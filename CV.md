@@ -35,7 +35,7 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 
 **Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab**  
 *Karachi, Pakistan | 2024 – Present*
-* Architected and deployed **21 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
+* Architected and deployed **22 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
 * Established a repeatable **5-Stage Blind RF Reverse-Engineering Methodology**: Baseband IQ Audit → Sub-Hz CFO Recovery → Orthogonal Tone/Pulse Demodulation → Frame Sync & Syndrome Extraction → Automated Unit Testing & Reporting.
 
 ---
@@ -54,7 +54,6 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 8. **`maritime-ais-vhf-gmsk-vessel-tracker`** — Maritime AIS (`161.975 MHz`) `9600 bps` GMSK Demodulator, HDLC CRC-16 Decoder & Coastal Vessel Radar (`6/6` CRC-valid vessels).
 8. **`uav-fhss-mavlink-rf-forensics-engine`** — Counter-UAS / UAV `20 MSPS` FHSS Hop Tracker (`2.50 ms` dwell) & MAVLink v2 (`0xFD`) GFSK Telemetry Decoder (`0 / 4,480` bit errors).
 8. **`fisint-pcm-fm-telemetry-decommutator`** — FISINT Multi-Subcarrier PCM/FM & IRIG-106 (`0xFAF320`) Telemetry Decommutator (`0 / 5,120` bit errors, `40/40` frames).
-8. **`ccsds-deep-space-telemetry-receiver`** — CCSDS 131.0-B-5 QPSK Telemetry Receiver, Doppler/Costas PLL, Sliding ASM (`0x1ACFFC1D`) Sync, Soft/Hard `K=7` Viterbi & `GF(2^8)` `RS(255,223)` Decoder (`5/5 pytest`).
 8. **`nr-5g-ofdm-pss-sss-cell-search-engine`** — 3GPP 5G NR (`FR1`) Blind OFDM CP Timing/CFO Sync & `PSS/SSS` Physical Cell ID (`PCI 428`) Engine.
 8. **`gnss-gps-l1-ca-acquisition-tracking-engine`** — GPS L1 C/A (`1575.42 MHz`) IS-GPS-200 Gold-Code 2D Acquisition (`0.0 Hz` / `0.00 chip` error) & Costas PLL/DLL Receiver.
 8. **`passive-bistatic-radar-low-rcs-forensics`** — Passive Bistatic Radar (`PBR`) ECA Clutter Suppressor (`39.9 dB`) & 2D Range-Doppler CAF Low-RCS Target Detector.
