@@ -35,12 +35,13 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 
 **Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab**  
 *Karachi, Pakistan | 2024 – Present*
-* Architected and deployed **24 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
+* Architected and deployed **25 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
 * Established a repeatable **5-Stage Blind RF Reverse-Engineering Methodology**: Baseband IQ Audit → Sub-Hz CFO Recovery → Orthogonal Tone/Pulse Demodulation → Frame Sync & Syndrome Extraction → Automated Unit Testing & Reporting.
 
 ---
 
 ### FEATURED PRODUCTION REPOSITORIES (`@signalresearchlab-dotcom`)
+1. **`uwb-ieee802154z-hrp-ranging-forensics`** — IEEE 802.15.4z HRP UWB Secure ToA Ranging (`8.08 cm` First-Path CIR vs `139.4 cm` NLOS bias), STS Anti-Spoofing & DS-TWR (`0.002 cm` clock-drift error, `5/5 pytest`).
 1. **`rf-pa-dpd-and-iq-imbalance-calibration-bench`** — RF Power Amplifier Memory-Polynomial DPD (`K=5, M=3`) & Widely-Linear I/Q Imbalance Calibration Bench for `64-QAM OFDM` (`1.23%` EVM, `-35.3 dB` NMSE, `5/5 pytest`).
 1. **`wideband-pfb-channelizer-burst-forensics`** — 16 MSPS 8-Channel Polyphase Filterbank (`M=8`), `SIGNAL/NOISE/UNCERTAIN` Burst Segmentation, `99%` OBW & PAPR CCDF (`5/5 pytest`).
 1. **`ccsds-deep-space-telemetry-receiver`** — CCSDS 131.0-B-5 QPSK Telemetry Receiver, Doppler/Costas PLL, Sliding ASM (`0x1ACFFC1D`) Sync, Soft/Hard `K=7` Viterbi & `GF(2^8)` `RS(255,223)` Decoder (`5/5 pytest`).

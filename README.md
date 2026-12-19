@@ -29,6 +29,7 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 
 | Project | Domain | Key Deliverables |
 | :--- | :--- | :--- |
+| [**uwb-ieee802154z-hrp-ranging-forensics**](https://github.com/signalresearchlab-dotcom/uwb-ieee802154z-hrp-ranging-forensics) | Secure UWB / Automotive | IEEE 802.15.4z HRP First-Path CIR (`8.08 cm` error), cryptographic STS anti-spoofing & DS-TWR (`5/5 pytest`) |
 | [**rf-pa-dpd-and-iq-imbalance-calibration-bench**](https://github.com/signalresearchlab-dotcom/rf-pa-dpd-and-iq-imbalance-calibration-bench) | RF Transceiver / DPD | Memory-Polynomial DPD (`K=5, M=3`) & widely-linear I/Q calibration for `64-QAM OFDM` (`1.23%` EVM, `5/5 pytest`) |
 | [**wideband-pfb-channelizer-burst-forensics**](https://github.com/signalresearchlab-dotcom/wideband-pfb-channelizer-burst-forensics) | Wideband SIGINT / PFB | 16 MSPS 8-ch PFB channelizer, `SIGNAL/NOISE/UNCERTAIN` burst gating, `99%` OBW & PAPR CCDF (`5/5 pytest`) |
 | [**ccsds-deep-space-telemetry-receiver**](https://github.com/signalresearchlab-dotcom/ccsds-deep-space-telemetry-receiver) | Deep-Space Telemetry / FEC | CCSDS 131.0-B-5 QPSK receiver, Doppler/Costas PLL, ASM sync, soft/hard K=7 Viterbi & GF(2^8) RS(255,223) (`5/5 pytest`) |
