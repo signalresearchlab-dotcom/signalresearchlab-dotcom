@@ -29,14 +29,14 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 
 | Project | Domain | Key Deliverables |
 | :--- | :--- | :--- |
-| [**ccsds-deep-space-telemetry-receiver**](https://github.com/signalresearchlab-dotcom/ccsds-deep-space-telemetry-receiver) | Deep-Space Telemetry / FEC | CCSDS 131.0-B-5 QPSK receiver, Doppler/Costas PLL, ASM sync, soft/hard K=7 Viterbi & GF(2^8) RS(255,223) (`5/5 pytest`) |
-| [**adsb-1090mhz-rf-forensics**](https://github.com/signalresearchlab-dotcom/adsb-1090mhz-rf-forensics) | Aviation SIGINT / SDR | 404 CRC-24 frames, 31 aircraft, Global+Local CPR GPS radar, interactive Leaflet map & PDF case study |
-| [**transponder-elint-rf-fingerprinting**](https://github.com/signalresearchlab-dotcom/transponder-elint-rf-fingerprinting) | Electronic Intelligence (ELINT) | Per-emitter crystal oscillator CFO signatures (`-23.7` to `+199.8 kHz`), SNR vs. slant range & flight phase |
-| [**aviation-traffic-kinematics-analyzer**](https://github.com/signalresearchlab-dotcom/aviation-traffic-kinematics-analyzer) | Airspace & Flight Dynamics | Specific Energy Altitude ($H_e$), climb/descent gradients (`ft/NM`), polar heading rose & channel duty cycle |
-| [**mode-s-crc24-pulse-demodulator-benchmark**](https://github.com/signalresearchlab-dotcom/mode-s-crc24-pulse-demodulator-benchmark) | Digital Comms & Coding | Live 12 MHz 2-PPM eye-diagram reconstruction & confidence-guided soft-decision CRC-24 recovery |
-| [**cpp-realtime-modes-crc24-engine**](https://github.com/signalresearchlab-dotcom/cpp-realtime-modes-crc24-engine) | Industrial C++17 DSP | Zero-dependency `-O3` C++17 Mode-S bit slicer, `0xFFF409` CRC-24 engine & throughput benchmark |
-| [**inmarsat-d-satellite-32mfsk-decoder**](https://github.com/signalresearchlab-dotcom/inmarsat-d-satellite-32mfsk-decoder) | Satellite SIGINT / L-Band | 1537.996 MHz Inmarsat-D 32-MFSK (20 Hz grid, 4 sym/s), 160-bit frame sync & GF(2) state-machine decoder |
-| [**inmarsat-d-gf2-state-machine-codec**](https://github.com/signalresearchlab-dotcom/inmarsat-d-gf2-state-machine-codec) | Satellite Coding Theory | Inmarsat-D GF(2) affine generator codec (0/480 bit errors), RS(31,15) GF(32) engine & unit tests |
+| [**ccsds-deep-space-telemetry-receiver**](https://github.comccsds-deep-space-telemetry-receiver) | Deep-Space Telemetry / FEC | CCSDS 131.0-B-5 QPSK receiver, Doppler/Costas PLL, ASM sync, soft/hard K=7 Viterbi & GF(2^8) RS(255,223) (`5/5 pytest`) |
+| [**adsb-1090mhz-rf-forensics**](https://github.comadsb-1090mhz-rf-forensics) | Aviation SIGINT / SDR | 404 CRC-24 frames, 31 aircraft, Global+Local CPR GPS radar, interactive Leaflet map & PDF case study |
+| [**transponder-elint-rf-fingerprinting**](https://github.comtransponder-elint-rf-fingerprinting) | Electronic Intelligence (ELINT) | Per-emitter crystal oscillator CFO signatures (`-23.7` to `+199.8 kHz`), SNR vs. slant range & flight phase |
+| [**aviation-traffic-kinematics-analyzer**](https://github.comaviation-traffic-kinematics-analyzer) | Airspace & Flight Dynamics | Specific Energy Altitude ($H_e$), climb/descent gradients (`ft/NM`), polar heading rose & channel duty cycle |
+| [**mode-s-crc24-pulse-demodulator-benchmark**](https://github.commode-s-crc24-pulse-demodulator-benchmark) | Digital Comms & Coding | Live 12 MHz 2-PPM eye-diagram reconstruction & confidence-guided soft-decision CRC-24 recovery |
+| [**cpp-realtime-modes-crc24-engine**](https://github.comcpp-realtime-modes-crc24-engine) | Industrial C++17 DSP | Zero-dependency `-O3` C++17 Mode-S bit slicer, `0xFFF409` CRC-24 engine & throughput benchmark |
+| [**inmarsat-d-satellite-32mfsk-decoder**](https://github.cominmarsat-d-satellite-32mfsk-decoder) | Satellite SIGINT / L-Band | 1537.996 MHz Inmarsat-D 32-MFSK (20 Hz grid, 4 sym/s), 160-bit frame sync & GF(2) state-machine decoder |
+| [**inmarsat-d-gf2-state-machine-codec**](https://github.cominmarsat-d-gf2-state-machine-codec) | Satellite Coding Theory | Inmarsat-D GF(2) affine generator codec (0/480 bit errors), RS(31,15) GF(32) engine & unit tests |
 | srl-blind-iq-forensics-suite | Baseband RF Forensics | Blind IQ envelope burst gating, sub-Hz CFO centering & Parseval/ENBW spectral leakage suite |
 
 ---
