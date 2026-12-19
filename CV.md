@@ -35,12 +35,13 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 
 **Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab**  
 *Karachi, Pakistan | 2024 – Present*
-* Architected and deployed **22 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
+* Architected and deployed **23 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
 * Established a repeatable **5-Stage Blind RF Reverse-Engineering Methodology**: Baseband IQ Audit → Sub-Hz CFO Recovery → Orthogonal Tone/Pulse Demodulation → Frame Sync & Syndrome Extraction → Automated Unit Testing & Reporting.
 
 ---
 
 ### FEATURED PRODUCTION REPOSITORIES (`@signalresearchlab-dotcom`)
+1. **`wideband-pfb-channelizer-burst-forensics`** — 16 MSPS 8-Channel Polyphase Filterbank (`M=8`), `SIGNAL/NOISE/UNCERTAIN` Burst Segmentation, `99%` OBW & PAPR CCDF (`5/5 pytest`).
 1. **`ccsds-deep-space-telemetry-receiver`** — CCSDS 131.0-B-5 QPSK Telemetry Receiver, Doppler/Costas PLL, Sliding ASM (`0x1ACFFC1D`) Sync, Soft/Hard `K=7` Viterbi & `GF(2^8)` `RS(255,223)` Decoder (`5/5 pytest`).
 1. **`inmarsat-d-satellite-32mfsk-decoder`** — L-Band Satellite (`1537.996 MHz`) 32-MFSK Demodulator (`231/231` symbols locked).
 2. **`inmarsat-d-gf2-state-machine-codec`** — Satellite `GF(2)` State-Machine Codec & `RS(31,15)` Engine (`0/80` bit errors).

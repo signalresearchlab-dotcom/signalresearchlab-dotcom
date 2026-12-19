@@ -29,6 +29,7 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 
 | Project | Domain | Key Deliverables |
 | :--- | :--- | :--- |
+| [**wideband-pfb-channelizer-burst-forensics**](https://github.comwideband-pfb-channelizer-burst-forensics) | Wideband SIGINT / PFB | 16 MSPS 8-ch PFB channelizer, `SIGNAL/NOISE/UNCERTAIN` burst gating, `99%` OBW & PAPR CCDF (`5/5 pytest`) |
 | [**ccsds-deep-space-telemetry-receiver**](https://github.comccsds-deep-space-telemetry-receiver) | Deep-Space Telemetry / FEC | CCSDS 131.0-B-5 QPSK receiver, Doppler/Costas PLL, ASM sync, soft/hard K=7 Viterbi & GF(2^8) RS(255,223) (`5/5 pytest`) |
 | [**adsb-1090mhz-rf-forensics**](https://github.comadsb-1090mhz-rf-forensics) | Aviation SIGINT / SDR | 404 CRC-24 frames, 31 aircraft, Global+Local CPR GPS radar, interactive Leaflet map & PDF case study |
 | [**transponder-elint-rf-fingerprinting**](https://github.comtransponder-elint-rf-fingerprinting) | Electronic Intelligence (ELINT) | Per-emitter crystal oscillator CFO signatures (`-23.7` to `+199.8 kHz`), SNR vs. slant range & flight phase |
