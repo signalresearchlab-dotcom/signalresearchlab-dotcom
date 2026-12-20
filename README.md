@@ -29,6 +29,7 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 
 | Project | Domain | Key Deliverables |
 | :--- | :--- | :--- |
+| [**fmcw-mimo-automotive-radar-4d-pointcloud-bench**](https://github.com/signalresearchlab-dotcom/fmcw-mimo-automotive-radar-4d-pointcloud-bench) | Automotive 4D Radar | `77 GHz` FMCW MIMO 2D Range-Doppler `OS-CFAR`, virtual-array DoA & 4D point-cloud (`5/5 pytest`) |
 | [**leo-satcom-dvb-s2x-ldpc-acm-modem-bench**](https://github.com/signalresearchlab-dotcom/leo-satcom-dvb-s2x-ldpc-acm-modem-bench) | LEO Satcom / 5G NTN | DVB-S2X `16-APSK`, LEO Doppler-rate PLL, sparse `LDPC` belief-propagation decoder & `ACM` (`5/5 pytest`) |
 | [**cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench**](https://github.com/signalresearchlab-dotcom/cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench) | Cognitive EW / LPI | Sub-noise (`-8 dB`) cyclostationary `SCD` LPI detector, blind `FHSS` de-hopper & `Q-Learning` anti-jammer (`5/5 pytest`) |
 | [**adaptive-beamforming-mvdr-music-doa-bench**](https://github.com/signalresearchlab-dotcom/adaptive-beamforming-mvdr-music-doa-bench) | Phased-Array EW / DoA | 16-ULA `MVDR/Capon` adaptive null-steering (`>46 dB` jammer nulls) & `MUSIC` DoA (`5/5 pytest`) |
@@ -62,5 +63,3 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 `Python` • `NumPy / SciPy` • `C++17` • `Linux / Bash` • `GNU Radio / RTL-SDR` • `FFT / Spectral Analysis` • `GeoJSON / Leaflet`
 
 **Direct Inquiries & Consulting:** `signalresearchlab@gmail.com` | Karachi, Pakistan
-
-- **77 GHz FMCW MIMO Automotive Radar (4D Point-Cloud Bench):** `signalresearchlab-dotcom/fmcw-mimo-automotive-radar-4d-pointcloud-bench` (`v1.0.0`, 5/5 pytest, 20 MSPS `(8,64,256)` `.cf32` cube, 4 diagnostic plots, `SHA256SUMS`).

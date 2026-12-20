@@ -35,12 +35,13 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 
 **Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab**  
 *Karachi, Pakistan | 2024 – Present*
-* Architected and deployed **30 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
+* Architected and deployed **31 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
 * Established a repeatable **5-Stage Blind RF Reverse-Engineering Methodology**: Baseband IQ Audit → Sub-Hz CFO Recovery → Orthogonal Tone/Pulse Demodulation → Frame Sync & Syndrome Extraction → Automated Unit Testing & Reporting.
 
 ---
 
 ### FEATURED PRODUCTION REPOSITORIES (`@signalresearchlab-dotcom`)
+1. **`fmcw-mimo-automotive-radar-4d-pointcloud-bench`** — `77 GHz` FMCW MIMO Automotive 4D Imaging Radar: 2D Range-Doppler `OS-CFAR`, Virtual-Array Azimuth & 4D Cartesian Point-Cloud (`5/5 pytest`).
 1. **`leo-satcom-dvb-s2x-ldpc-acm-modem-bench`** — LEO Satcom & 5G NTN Modem: DVB-S2X `4+12` `16-APSK`, Doppler-Rate PLL (`+28.5 kHz`, `-4.2 kHz/s`), Sparse `LDPC` Soft Decoder & `ACM` Bench (`5/5 pytest`).
 1. **`cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench`** — Cognitive Electronic Warfare: Cyclostationary `SCD` Sub-Noise LPI Detector (`-8 dB` SNR), 4th-Power Blind `FHSS` De-Hopper (`<1 kHz` RMSE) & `Q-Learning` Anti-Jamming (`92.7%` PDR, `5/5 pytest`).
 1. **`adaptive-beamforming-mvdr-music-doa-bench`** — 16-Element Phased-Array Adaptive Beamforming (`MVDR/Capon` null-steering `>46 dB`) & High-Resolution `MUSIC` DoA Estimation (`5/5 pytest`).
@@ -76,5 +77,3 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 * **Bachelor of Commerce (B.Com)** — Quantitative Data Analysis, Project Operations & Commercial Management.
 * **Certificate in Information Technology (CIT)** — Computer Systems Architecture, Networking & Linux CLI Administration.
 * **Languages:** English (Technical & Legal Fluency), Urdu (Native).
-
-- **77 GHz FMCW MIMO Automotive Radar (4D Point-Cloud Bench):** `signalresearchlab-dotcom/fmcw-mimo-automotive-radar-4d-pointcloud-bench` (`v1.0.0`, 5/5 pytest, 20 MSPS `(8,64,256)` `.cf32` cube, 4 diagnostic plots, `SHA256SUMS`).
