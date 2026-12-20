@@ -63,3 +63,9 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 `Python` • `NumPy / SciPy` • `C++17` • `Linux / Bash` • `GNU Radio / RTL-SDR` • `FFT / Spectral Analysis` • `GeoJSON / Leaflet`
 
 **Direct Inquiries & Consulting:** `signalresearchlab@gmail.com` | Karachi, Pakistan
+
+---
+
+## Consulting, Custom R&D & Research Collaboration
+
+![Signal Research Lab — Consulting & Collaboration](SIGNAL_RESEARCH_LAB_SERVICES.png)
