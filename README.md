@@ -62,3 +62,5 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 `Python` • `NumPy / SciPy` • `C++17` • `Linux / Bash` • `GNU Radio / RTL-SDR` • `FFT / Spectral Analysis` • `GeoJSON / Leaflet`
 
 **Direct Inquiries & Consulting:** `signalresearchlab@gmail.com` | Karachi, Pakistan
+
+- **77 GHz FMCW MIMO Automotive Radar (4D Point-Cloud Bench):** `signalresearchlab-dotcom/fmcw-mimo-automotive-radar-4d-pointcloud-bench` (`v1.0.0`, 5/5 pytest, 20 MSPS `(8,64,256)` `.cf32` cube, 4 diagnostic plots, `SHA256SUMS`).

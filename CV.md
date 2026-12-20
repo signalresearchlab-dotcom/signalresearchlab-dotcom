@@ -76,3 +76,5 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 * **Bachelor of Commerce (B.Com)** — Quantitative Data Analysis, Project Operations & Commercial Management.
 * **Certificate in Information Technology (CIT)** — Computer Systems Architecture, Networking & Linux CLI Administration.
 * **Languages:** English (Technical & Legal Fluency), Urdu (Native).
+
+- **77 GHz FMCW MIMO Automotive Radar (4D Point-Cloud Bench):** `signalresearchlab-dotcom/fmcw-mimo-automotive-radar-4d-pointcloud-bench` (`v1.0.0`, 5/5 pytest, 20 MSPS `(8,64,256)` `.cf32` cube, 4 diagnostic plots, `SHA256SUMS`).
