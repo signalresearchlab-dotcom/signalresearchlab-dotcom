@@ -29,6 +29,7 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 
 | Project | Domain | Key Deliverables |
 | :--- | :--- | :--- |
+| [**cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench**](https://github.com/signalresearchlab-dotcom/cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench) | Cognitive EW / LPI | Sub-noise (`-8 dB`) cyclostationary `SCD` LPI detector, blind `FHSS` de-hopper & `Q-Learning` anti-jammer (`5/5 pytest`) |
 | [**adaptive-beamforming-mvdr-music-doa-bench**](https://github.com/signalresearchlab-dotcom/adaptive-beamforming-mvdr-music-doa-bench) | Phased-Array EW / DoA | 16-ULA `MVDR/Capon` adaptive null-steering (`>46 dB` jammer nulls) & `MUSIC` DoA (`5/5 pytest`) |
 | [**mimo-ofdm-channel-estimation-and-mmse-precoding-bench**](https://github.com/signalresearchlab-dotcom/mimo-ofdm-channel-estimation-and-mmse-precoding-bench) | 5G/6G MIMO-OFDM | `4x4` Bayesian MMSE channel estimation (`+6.79 dB` gain) & closed-loop SVD `16-QAM` precoding (`5/5 pytest`) |
 | [**sar-range-doppler-pga-autofocus-engine**](https://github.com/signalresearchlab-dotcom/sar-range-doppler-pga-autofocus-engine) | Airborne Radar / SAR | X-Band (`9.65 GHz`) 2D SAR Range-Doppler RCMC & blind Phase Gradient Autofocus (`PGA`, `5/5 pytest`) |

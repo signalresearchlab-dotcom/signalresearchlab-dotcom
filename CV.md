@@ -35,12 +35,13 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 
 **Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab**  
 *Karachi, Pakistan | 2024 – Present*
-* Architected and deployed **28 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
+* Architected and deployed **29 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
 * Established a repeatable **5-Stage Blind RF Reverse-Engineering Methodology**: Baseband IQ Audit → Sub-Hz CFO Recovery → Orthogonal Tone/Pulse Demodulation → Frame Sync & Syndrome Extraction → Automated Unit Testing & Reporting.
 
 ---
 
 ### FEATURED PRODUCTION REPOSITORIES (`@signalresearchlab-dotcom`)
+1. **`cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench`** — Cognitive Electronic Warfare: Cyclostationary `SCD` Sub-Noise LPI Detector (`-8 dB` SNR), 4th-Power Blind `FHSS` De-Hopper (`<1 kHz` RMSE) & `Q-Learning` Anti-Jamming (`92.7%` PDR, `5/5 pytest`).
 1. **`adaptive-beamforming-mvdr-music-doa-bench`** — 16-Element Phased-Array Adaptive Beamforming (`MVDR/Capon` null-steering `>46 dB`) & High-Resolution `MUSIC` DoA Estimation (`5/5 pytest`).
 1. **`mimo-ofdm-channel-estimation-and-mmse-precoding-bench`** — `4x4` MIMO-OFDM Spatial Multiplexing, Bayesian Wiener/MMSE Channel Estimation (`+6.79 dB` gain over LS) & Closed-Loop SVD Eigenmode Precoding (`6.72%` 16-QAM EVM, `5/5 pytest`).
 1. **`sar-range-doppler-pga-autofocus-engine`** — X-Band (`9.65 GHz`) Synthetic Aperture Radar (SAR) Range-Doppler Imaging (`RCMC`) & Blind Phase Gradient Autofocus (`PGA`) Engine (`+4.07 dB` contrast gain, `5/5 pytest`).
