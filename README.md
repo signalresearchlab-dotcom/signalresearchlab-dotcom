@@ -29,7 +29,7 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 
 | Project | Domain | Key Deliverables |
 | :--- | :--- | :--- |
-| [**leo-satcom-dvb-s2x-ldpc-acm-modem-bench**](https://github.comleo-satcom-dvb-s2x-ldpc-acm-modem-bench) | LEO Satcom / 5G NTN | DVB-S2X `16-APSK`, LEO Doppler-rate PLL, sparse `LDPC` belief-propagation decoder & `ACM` (`5/5 pytest`) |
+| [**leo-satcom-dvb-s2x-ldpc-acm-modem-bench**](https://github.com/signalresearchlab-dotcom/leo-satcom-dvb-s2x-ldpc-acm-modem-bench) | LEO Satcom / 5G NTN | DVB-S2X `16-APSK`, LEO Doppler-rate PLL, sparse `LDPC` belief-propagation decoder & `ACM` (`5/5 pytest`) |
 | [**cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench**](https://github.com/signalresearchlab-dotcom/cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench) | Cognitive EW / LPI | Sub-noise (`-8 dB`) cyclostationary `SCD` LPI detector, blind `FHSS` de-hopper & `Q-Learning` anti-jammer (`5/5 pytest`) |
 | [**adaptive-beamforming-mvdr-music-doa-bench**](https://github.com/signalresearchlab-dotcom/adaptive-beamforming-mvdr-music-doa-bench) | Phased-Array EW / DoA | 16-ULA `MVDR/Capon` adaptive null-steering (`>46 dB` jammer nulls) & `MUSIC` DoA (`5/5 pytest`) |
 | [**mimo-ofdm-channel-estimation-and-mmse-precoding-bench**](https://github.com/signalresearchlab-dotcom/mimo-ofdm-channel-estimation-and-mmse-precoding-bench) | 5G/6G MIMO-OFDM | `4x4` Bayesian MMSE channel estimation (`+6.79 dB` gain) & closed-loop SVD `16-QAM` precoding (`5/5 pytest`) |
