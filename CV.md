@@ -35,12 +35,13 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 
 **Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab**  
 *Karachi, Pakistan | 2024 – Present*
-* Architected and deployed **29 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
+* Architected and deployed **30 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
 * Established a repeatable **5-Stage Blind RF Reverse-Engineering Methodology**: Baseband IQ Audit → Sub-Hz CFO Recovery → Orthogonal Tone/Pulse Demodulation → Frame Sync & Syndrome Extraction → Automated Unit Testing & Reporting.
 
 ---
 
 ### FEATURED PRODUCTION REPOSITORIES (`@signalresearchlab-dotcom`)
+1. **`leo-satcom-dvb-s2x-ldpc-acm-modem-bench`** — LEO Satcom & 5G NTN Modem: DVB-S2X `4+12` `16-APSK`, Doppler-Rate PLL (`+28.5 kHz`, `-4.2 kHz/s`), Sparse `LDPC` Soft Decoder & `ACM` Bench (`5/5 pytest`).
 1. **`cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench`** — Cognitive Electronic Warfare: Cyclostationary `SCD` Sub-Noise LPI Detector (`-8 dB` SNR), 4th-Power Blind `FHSS` De-Hopper (`<1 kHz` RMSE) & `Q-Learning` Anti-Jamming (`92.7%` PDR, `5/5 pytest`).
 1. **`adaptive-beamforming-mvdr-music-doa-bench`** — 16-Element Phased-Array Adaptive Beamforming (`MVDR/Capon` null-steering `>46 dB`) & High-Resolution `MUSIC` DoA Estimation (`5/5 pytest`).
 1. **`mimo-ofdm-channel-estimation-and-mmse-precoding-bench`** — `4x4` MIMO-OFDM Spatial Multiplexing, Bayesian Wiener/MMSE Channel Estimation (`+6.79 dB` gain over LS) & Closed-Loop SVD Eigenmode Precoding (`6.72%` 16-QAM EVM, `5/5 pytest`).
