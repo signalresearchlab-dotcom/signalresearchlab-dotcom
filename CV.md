@@ -2,9 +2,9 @@
 **RF & DSP Reverse-Engineering Engineer | Software-Defined Radio (SDR) • SIGINT / ELINT • Satellite & Aviation Telemetry**  
 **Organization:** Signal Research Lab (Founder & Principal RF Researcher)  
 **Location:** Karachi, Pakistan | **Mobile:** +92 333 2522802 | **Email:** signalresearchlab@gmail.com  
-**GitHub Portfolio:** [@signalresearchlab-dotcom](https://signalresearchlab-dotcom.github.io/signalresearchlab-dotcom//signalresearchlab-dotcom) (32 Public Production Repositories)
+**GitHub Portfolio:** [@signalresearchlab-dotcom](https://github.com/signalresearchlab-dotcom/signalresearchlab-dotcom) (32 Public Production Repositories)
 
-[![Interactive Web Portfolio](https://img.shields.io/badge/INTERACTIVE%20WEB%20PORTFOLIO-LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B)](https://signalresearchlab-dotcom.github.io/signalresearchlab-dotcom/) [![Full CV](https://img.shields.io/badge/FULL%20CV-CV.MD-10B981?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=1E293B)](https://signalresearchlab-dotcom.github.io/signalresearchlab-dotcom//signalresearchlab-dotcom/signalresearchlab-dotcom/blob/main/CV.md)
+[![Interactive Web Portfolio](https://signalresearchlab-dotcom.github.io/signalresearchlab-dotcom/)](https://signalresearchlab-dotcom.github.io/signalresearchlab-dotcom/) [![Full CV](https://img.shields.io/badge/FULL%20CV-CV.MD-10B981?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=1E293B)](https://github.com/signalresearchlab-dotcom/signalresearchlab-dotcom/signalresearchlab-dotcom/blob/main/CV.md)
 
 
 ---
