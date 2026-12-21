@@ -35,40 +35,40 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 
 **Founder & Principal RF / DSP Reverse-Engineering Engineer — Signal Research Lab**  
 *Karachi, Pakistan | 2024 – Present*
-* Architected and deployed **31 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
+* Architected and deployed **32 open-source, unit-tested RF/DSP & SIGINT production repositories** under `@signalresearchlab-dotcom`.
 * Established a repeatable **5-Stage Blind RF Reverse-Engineering Methodology**: Baseband IQ Audit → Sub-Hz CFO Recovery → Orthogonal Tone/Pulse Demodulation → Frame Sync & Syndrome Extraction → Automated Unit Testing & Reporting.
 
 ---
 
 ### FEATURED PRODUCTION REPOSITORIES (`@signalresearchlab-dotcom`)
-1. **`fmcw-mimo-automotive-radar-4d-pointcloud-bench`** — `77 GHz` FMCW MIMO Automotive 4D Imaging Radar: 2D Range-Doppler `OS-CFAR`, Virtual-Array Azimuth & 4D Cartesian Point-Cloud (`5/5 pytest`).
-1. **`leo-satcom-dvb-s2x-ldpc-acm-modem-bench`** — LEO Satcom & 5G NTN Modem: DVB-S2X `4+12` `16-APSK`, Doppler-Rate PLL (`+28.5 kHz`, `-4.2 kHz/s`), Sparse `LDPC` Soft Decoder & `ACM` Bench (`5/5 pytest`).
-1. **`cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench`** — Cognitive Electronic Warfare: Cyclostationary `SCD` Sub-Noise LPI Detector (`-8 dB` SNR), 4th-Power Blind `FHSS` De-Hopper (`<1 kHz` RMSE) & `Q-Learning` Anti-Jamming (`92.7%` PDR, `5/5 pytest`).
-1. **`adaptive-beamforming-mvdr-music-doa-bench`** — 16-Element Phased-Array Adaptive Beamforming (`MVDR/Capon` null-steering `>46 dB`) & High-Resolution `MUSIC` DoA Estimation (`5/5 pytest`).
-1. **`mimo-ofdm-channel-estimation-and-mmse-precoding-bench`** — `4x4` MIMO-OFDM Spatial Multiplexing, Bayesian Wiener/MMSE Channel Estimation (`+6.79 dB` gain over LS) & Closed-Loop SVD Eigenmode Precoding (`6.72%` 16-QAM EVM, `5/5 pytest`).
-1. **`sar-range-doppler-pga-autofocus-engine`** — X-Band (`9.65 GHz`) Synthetic Aperture Radar (SAR) Range-Doppler Imaging (`RCMC`) & Blind Phase Gradient Autofocus (`PGA`) Engine (`+4.07 dB` contrast gain, `5/5 pytest`).
-1. **`uwb-ieee802154z-hrp-ranging-forensics`** — IEEE 802.15.4z HRP UWB Secure ToA Ranging (`8.08 cm` First-Path CIR vs `139.4 cm` NLOS bias), STS Anti-Spoofing & DS-TWR (`0.002 cm` clock-drift error, `5/5 pytest`).
-1. **`rf-pa-dpd-and-iq-imbalance-calibration-bench`** — RF Power Amplifier Memory-Polynomial DPD (`K=5, M=3`) & Widely-Linear I/Q Imbalance Calibration Bench for `64-QAM OFDM` (`1.23%` EVM, `-35.3 dB` NMSE, `5/5 pytest`).
-1. **`wideband-pfb-channelizer-burst-forensics`** — 16 MSPS 8-Channel Polyphase Filterbank (`M=8`), `SIGNAL/NOISE/UNCERTAIN` Burst Segmentation, `99%` OBW & PAPR CCDF (`5/5 pytest`).
-1. **`ccsds-deep-space-telemetry-receiver`** — CCSDS 131.0-B-5 QPSK Telemetry Receiver, Doppler/Costas PLL, Sliding ASM (`0x1ACFFC1D`) Sync, Soft/Hard `K=7` Viterbi & `GF(2^8)` `RS(255,223)` Decoder (`5/5 pytest`).
-1. **`inmarsat-d-satellite-32mfsk-decoder`** — L-Band Satellite (`1537.996 MHz`) 32-MFSK Demodulator (`231/231` symbols locked).
-2. **`inmarsat-d-gf2-state-machine-codec`** — Satellite `GF(2)` State-Machine Codec & `RS(31,15)` Engine (`0/80` bit errors).
-3. **`adsb-1090mhz-rf-forensics`** — Aviation SIGINT, CRC-24 Decoder & CPR Interactive Leaflet Radar (`31` aircraft).
-4. **`transponder-elint-rf-fingerprinting`** — ELINT Emitter Profiling & Crystal Oscillator Drift Analysis.
-5. **`aviation-traffic-kinematics-analyzer`** — Airspace & Flight Dynamics Engine ($H_e$ and climb gradients).
-6. **`cpp-realtime-modes-crc24-engine`** — Industrial C++17 `-O3` Real-Time DSP Engine & Eye-Diagram Benchmarks.
-7. **`noaa-apt-vhf-satellite-iq-forensics`** — NOAA APT (`137 MHz`) VHF Weather Satellite IQ Reverse Engineering (`-19.52 Hz/s` LEO Doppler, `2400.88 Hz` AM Hilbert demod & Dual Sync-A/B `r = 0.9432` image decommutation).
-8. **`rf-smith-chart-impedance-matching-analyzer`** — Microwave & RF Smith Chart Conjugate Impedance Matching & `S11/S21` VNA Analyzer (`VSWR 1.00` at `2.45 GHz`).
-8. **`analog-rf-frontend-cascade-analyzer`** — Analog RF Front-End Cascade Analyzer (`2.94 dB` Friis NF, `-3.02 dBm` IIP3, `72.03 dB` SFDR & two-tone IMD3 spectrum).
-8. **`rf-music-aoa-direction-finding-engine`** — Multi-Antenna Phase-Interferometer & `MUSIC` Super-Resolution AoA Direction-Finding Engine (`0.0°` sub-Rayleigh bearing error).
-8. **`maritime-ais-vhf-gmsk-vessel-tracker`** — Maritime AIS (`161.975 MHz`) `9600 bps` GMSK Demodulator, HDLC CRC-16 Decoder & Coastal Vessel Radar (`6/6` CRC-valid vessels).
-8. **`uav-fhss-mavlink-rf-forensics-engine`** — Counter-UAS / UAV `20 MSPS` FHSS Hop Tracker (`2.50 ms` dwell) & MAVLink v2 (`0xFD`) GFSK Telemetry Decoder (`0 / 4,480` bit errors).
-8. **`fisint-pcm-fm-telemetry-decommutator`** — FISINT Multi-Subcarrier PCM/FM & IRIG-106 (`0xFAF320`) Telemetry Decommutator (`0 / 5,120` bit errors, `40/40` frames).
-8. **`nr-5g-ofdm-pss-sss-cell-search-engine`** — 3GPP 5G NR (`FR1`) Blind OFDM CP Timing/CFO Sync & `PSS/SSS` Physical Cell ID (`PCI 428`) Engine.
-8. **`gnss-gps-l1-ca-acquisition-tracking-engine`** — GPS L1 C/A (`1575.42 MHz`) IS-GPS-200 Gold-Code 2D Acquisition (`0.0 Hz` / `0.00 chip` error) & Costas PLL/DLL Receiver.
-8. **`passive-bistatic-radar-low-rcs-forensics`** — Passive Bistatic Radar (`PBR`) ECA Clutter Suppressor (`39.9 dB`) & 2D Range-Doppler CAF Low-RCS Target Detector.
-8. **`elint-radar-pdw-deinterleaver`** — Electronic Warfare `20 MSPS` Radar PDW Extractor (`21.0 ns` TOA), CDIF PRI De-interleaver & Intra-Pulse AMC.
-8. **`srl-blind-iq-forensics-suite` & `rf-iq-signal-integrity-and-cfo-profiler`** — Baseband RF Forensics & Parseval Auditing.
+2. **`fmcw-mimo-automotive-radar-4d-pointcloud-bench`** — `77 GHz` FMCW MIMO Automotive 4D Imaging Radar: 2D Range-Doppler `OS-CFAR`, Virtual-Array Azimuth & 4D Cartesian Point-Cloud (`5/5 pytest`).
+2. **`leo-satcom-dvb-s2x-ldpc-acm-modem-bench`** — LEO Satcom & 5G NTN Modem: DVB-S2X `4+12` `16-APSK`, Doppler-Rate PLL (`+28.5 kHz`, `-4.2 kHz/s`), Sparse `LDPC` Soft Decoder & `ACM` Bench (`5/5 pytest`).
+2. **`cognitive-anti-jam-fhss-cyclostationary-lpi-radar-bench`** — Cognitive Electronic Warfare: Cyclostationary `SCD` Sub-Noise LPI Detector (`-8 dB` SNR), 4th-Power Blind `FHSS` De-Hopper (`<1 kHz` RMSE) & `Q-Learning` Anti-Jamming (`92.7%` PDR, `5/5 pytest`).
+2. **`adaptive-beamforming-mvdr-music-doa-bench`** — 16-Element Phased-Array Adaptive Beamforming (`MVDR/Capon` null-steering `>46 dB`) & High-Resolution `MUSIC` DoA Estimation (`5/5 pytest`).
+2. **`mimo-ofdm-channel-estimation-and-mmse-precoding-bench`** — `4x4` MIMO-OFDM Spatial Multiplexing, Bayesian Wiener/MMSE Channel Estimation (`+6.79 dB` gain over LS) & Closed-Loop SVD Eigenmode Precoding (`6.72%` 16-QAM EVM, `5/5 pytest`).
+2. **`sar-range-doppler-pga-autofocus-engine`** — X-Band (`9.65 GHz`) Synthetic Aperture Radar (SAR) Range-Doppler Imaging (`RCMC`) & Blind Phase Gradient Autofocus (`PGA`) Engine (`+4.07 dB` contrast gain, `5/5 pytest`).
+2. **`uwb-ieee802154z-hrp-ranging-forensics`** — IEEE 802.15.4z HRP UWB Secure ToA Ranging (`8.08 cm` First-Path CIR vs `139.4 cm` NLOS bias), STS Anti-Spoofing & DS-TWR (`0.002 cm` clock-drift error, `5/5 pytest`).
+2. **`rf-pa-dpd-and-iq-imbalance-calibration-bench`** — RF Power Amplifier Memory-Polynomial DPD (`K=5, M=3`) & Widely-Linear I/Q Imbalance Calibration Bench for `64-QAM OFDM` (`1.23%` EVM, `-35.3 dB` NMSE, `5/5 pytest`).
+2. **`wideband-pfb-channelizer-burst-forensics`** — 16 MSPS 8-Channel Polyphase Filterbank (`M=8`), `SIGNAL/NOISE/UNCERTAIN` Burst Segmentation, `99%` OBW & PAPR CCDF (`5/5 pytest`).
+2. **`ccsds-deep-space-telemetry-receiver`** — CCSDS 131.0-B-5 QPSK Telemetry Receiver, Doppler/Costas PLL, Sliding ASM (`0x1ACFFC1D`) Sync, Soft/Hard `K=7` Viterbi & `GF(2^8)` `RS(255,223)` Decoder (`5/5 pytest`).
+2. **`inmarsat-d-satellite-32mfsk-decoder`** — L-Band Satellite (`1537.996 MHz`) 32-MFSK Demodulator (`231/231` symbols locked).
+3. **`inmarsat-d-gf2-state-machine-codec`** — Satellite `GF(2)` State-Machine Codec & `RS(31,15)` Engine (`0/80` bit errors).
+4. **`adsb-1090mhz-rf-forensics`** — Aviation SIGINT, CRC-24 Decoder & CPR Interactive Leaflet Radar (`31` aircraft).
+5. **`transponder-elint-rf-fingerprinting`** — ELINT Emitter Profiling & Crystal Oscillator Drift Analysis.
+6. **`aviation-traffic-kinematics-analyzer`** — Airspace & Flight Dynamics Engine ($H_e$ and climb gradients).
+7. **`cpp-realtime-modes-crc24-engine`** — Industrial C++17 `-O3` Real-Time DSP Engine & Eye-Diagram Benchmarks.
+8. **`noaa-apt-vhf-satellite-iq-forensics`** — NOAA APT (`137 MHz`) VHF Weather Satellite IQ Reverse Engineering (`-19.52 Hz/s` LEO Doppler, `2400.88 Hz` AM Hilbert demod & Dual Sync-A/B `r = 0.9432` image decommutation).
+9. **`rf-smith-chart-impedance-matching-analyzer`** — Microwave & RF Smith Chart Conjugate Impedance Matching & `S11/S21` VNA Analyzer (`VSWR 1.00` at `2.45 GHz`).
+9. **`analog-rf-frontend-cascade-analyzer`** — Analog RF Front-End Cascade Analyzer (`2.94 dB` Friis NF, `-3.02 dBm` IIP3, `72.03 dB` SFDR & two-tone IMD3 spectrum).
+9. **`rf-music-aoa-direction-finding-engine`** — Multi-Antenna Phase-Interferometer & `MUSIC` Super-Resolution AoA Direction-Finding Engine (`0.0°` sub-Rayleigh bearing error).
+9. **`maritime-ais-vhf-gmsk-vessel-tracker`** — Maritime AIS (`161.975 MHz`) `9600 bps` GMSK Demodulator, HDLC CRC-16 Decoder & Coastal Vessel Radar (`6/6` CRC-valid vessels).
+9. **`uav-fhss-mavlink-rf-forensics-engine`** — Counter-UAS / UAV `20 MSPS` FHSS Hop Tracker (`2.50 ms` dwell) & MAVLink v2 (`0xFD`) GFSK Telemetry Decoder (`0 / 4,480` bit errors).
+9. **`fisint-pcm-fm-telemetry-decommutator`** — FISINT Multi-Subcarrier PCM/FM & IRIG-106 (`0xFAF320`) Telemetry Decommutator (`0 / 5,120` bit errors, `40/40` frames).
+9. **`nr-5g-ofdm-pss-sss-cell-search-engine`** — 3GPP 5G NR (`FR1`) Blind OFDM CP Timing/CFO Sync & `PSS/SSS` Physical Cell ID (`PCI 428`) Engine.
+9. **`gnss-gps-l1-ca-acquisition-tracking-engine`** — GPS L1 C/A (`1575.42 MHz`) IS-GPS-200 Gold-Code 2D Acquisition (`0.0 Hz` / `0.00 chip` error) & Costas PLL/DLL Receiver.
+9. **`passive-bistatic-radar-low-rcs-forensics`** — Passive Bistatic Radar (`PBR`) ECA Clutter Suppressor (`39.9 dB`) & 2D Range-Doppler CAF Low-RCS Target Detector.
+9. **`elint-radar-pdw-deinterleaver`** — Electronic Warfare `20 MSPS` Radar PDW Extractor (`21.0 ns` TOA), CDIF PRI De-interleaver & Intra-Pulse AMC.
+9. **`srl-blind-iq-forensics-suite` & `rf-iq-signal-integrity-and-cfo-profiler`** — Baseband RF Forensics & Parseval Auditing.
 
 ---
 
