@@ -63,7 +63,7 @@ for title, desc in items:
 
 ax.text(5.0, 39.5, "TECHNICAL STACK & FORMAL CREDENTIALS", color="#0f172a", fontsize=10.0, fontweight="bold")
 ax.plot([5.0, 95.0], [38.3, 38.3], color="#0284c7", lw=1.2)
-ax.text(5.5, 35.3, "• DSP & Languages: Python (NumPy, SciPy, Matplotlib), Modern C++17 (-O3), Linux/Bash, GNU Radio, GitHub Actions CI.", color="#1e293b", fontsize=8.0)
+ax.text(5.5, 35.3, "• DSP & Languages: Python (NumPy, SciPy, Matplotlib), Modern C++17 (-O3), Linux/Bash, pybind11, GitHub Actions CI.", color="#1e293b", fontsize=8.0)
 ax.text(5.5, 32.5, "• RF & SDR Hardware: USRP, RTL-SDR, Zynq SDR, Phase-Coherent Arrays, VNA S-Parameters, Microstrip PCB CAD.", color="#1e293b", fontsize=8.0)
 ax.text(5.5, 29.7, "• Education & Governance: Bachelor of Laws (LLB) • Bachelor of Commerce (B.Com) • Certificate in IT (CIT) — Karachi.", color="#1e293b", fontsize=8.0)
 ax.text(50.0, 8.0, "Signal Research Lab (SRL)  •  Karachi, Pakistan  •  All Rights Reserved", color="#64748b", fontsize=7.5, ha="center")
