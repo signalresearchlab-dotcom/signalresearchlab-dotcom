@@ -31,6 +31,7 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 
 | Project | Domain | Key Deliverables |
 | :--- | :--- | :--- |
+| **[pinn-cognitive-ew-cochannel-forensics](https://github.com)** | Cognitive EW / PINN | Parseval-verified co-channel emitter separation (`RelErr=1.63e-16`), MUSIC jammer excision & PINN recovery |
 | [**gnss-anti-jam-crpa-spoofing-forensics-bench**](https://github.com/signalresearchlab-dotcom/gnss-anti-jam-crpa-spoofing-forensics-bench) | GNSS Anti-Jam / EW | 4-Element CRPA spatial nulling (>19 dB suppression, +14.9 dB SNR gain) & SQM meaconing spoofing forensics (6/6 pytest) |
 | [**fmcw-mimo-automotive-radar-4d-pointcloud-bench**](https://github.com/signalresearchlab-dotcom/fmcw-mimo-automotive-radar-4d-pointcloud-bench) | Automotive 4D Radar | `77 GHz` FMCW MIMO 2D Range-Doppler `OS-CFAR`, virtual-array DoA & 4D point-cloud (`5/5 pytest`) |
 | [**leo-satcom-dvb-s2x-ldpc-acm-modem-bench**](https://github.com/signalresearchlab-dotcom/leo-satcom-dvb-s2x-ldpc-acm-modem-bench) | LEO Satcom / 5G NTN | DVB-S2X `16-APSK`, LEO Doppler-rate PLL, sparse `LDPC` belief-propagation decoder & `ACM` (`5/5 pytest`) |

@@ -80,3 +80,8 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 * **Bachelor of Commerce (B.Com)** — Quantitative Data Analysis, Project Operations & Commercial Management.
 * **Certificate in Information Technology (CIT)** — Computer Systems Architecture, Networking & Linux CLI Administration.
 * **Languages:** English (Technical & Legal Fluency), Urdu (Native).
+
+## Latest Flagship Projects (2026)
+
+- **Physics-Informed Neural Network (PINN) & Subspace Cognitive EW Forensics (`pinn-cognitive-ew-cochannel-forensics`):** Parseval energy conservation (`< 1e-12` relative error), MUSIC subspace co-channel jammer localization (`< 2500 Hz`), and physics-constrained neural constellation recovery with 4 diagnostic plots and SHA-256 provenance.
+- **4-Element GNSS CRPA Anti-Jamming & SQM Spoofing Forensics Bench (`gnss-anti-jam-crpa-spoofing-forensics-bench`):** Zero-copy C++17 (`pybind11`) spatial covariance kernel, MVDR dual-jammer null-steering (`19.15 dB` suppression, `+14.96 dB` PRN-7 SNR gain), and Signal Quality Monitoring (`SQM`) meaconing spoofing detection (`7/7 pytest`).
