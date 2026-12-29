@@ -85,3 +85,5 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 
 - **Physics-Informed Neural Network (PINN) & Subspace Cognitive EW Forensics (`pinn-cognitive-ew-cochannel-forensics`):** Parseval energy conservation (`< 1e-12` relative error), MUSIC subspace co-channel jammer localization (`< 2500 Hz`), and physics-constrained neural constellation recovery with 4 diagnostic plots and SHA-256 provenance.
 - **4-Element GNSS CRPA Anti-Jamming & SQM Spoofing Forensics Bench (`gnss-anti-jam-crpa-spoofing-forensics-bench`):** Zero-copy C++17 (`pybind11`) spatial covariance kernel, MVDR dual-jammer null-steering (`19.15 dB` suppression, `+14.96 dB` PRN-7 SNR gain), and Signal Quality Monitoring (`SQM`) meaconing spoofing detection (`7/7 pytest`).
+- **[sub-noise-floor-multi-emitter-iq-forensics](https://github.com)** — Sub-Noise Floor (`-12 dB SNR`) Multi-Emitter Blind IQ Detection, Coherent Integration & Spectral Kurtosis Forensics Suite.
+- **[mode-s-crc24-pulse-demodulator-benchmark](https://github.com)** — Live 12 MSPS 1090 MHz 2-PPM Pulse Eye-Diagram Reconstruction & Confidence-Guided Soft-Decision Mode-S CRC-24 Syndrome Recovery Benchmark.
