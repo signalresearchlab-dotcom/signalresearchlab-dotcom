@@ -2,7 +2,7 @@
 **RF & DSP Reverse-Engineering Engineer | Software-Defined Radio (SDR) • SIGINT / ELINT • Satellite & Aviation Telemetry**  
 **Organization:** Signal Research Lab (Founder & Principal RF Researcher)  
 **Location:** Karachi, Pakistan | **Mobile:** +92 333 2522802 | **Email:** signalresearchlab@gmail.com  
-**GitHub Portfolio:** [@signalresearchlab-dotcom](https://github.com/signalresearchlab-dotcom) (33 Public Production Repositories)
+**GitHub Portfolio:** [@signalresearchlab-dotcom](https://github.com/signalresearchlab-dotcom) (34 Public Production Repositories)
 
 [![Interactive Web Portfolio](https://img.shields.io/badge/INTERACTIVE%20WEB%20PORTFOLIO-LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B)](https://signalresearchlab-dotcom.github.io/signalresearchlab-dotcom/) [![Full CV](https://img.shields.io/badge/FULL%20CV-CV.MD-10B981?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=1E293B)](https://github.com/signalresearchlab-dotcom/signalresearchlab-dotcom/blob/main/CV.md)
 
@@ -87,3 +87,4 @@ Results-driven **RF Signal Processing & Physical-Layer Protocol Reverse-Engineer
 - **4-Element GNSS CRPA Anti-Jamming & SQM Spoofing Forensics Bench (`gnss-anti-jam-crpa-spoofing-forensics-bench`):** Zero-copy C++17 (`pybind11`) spatial covariance kernel, MVDR dual-jammer null-steering (`19.15 dB` suppression, `+14.96 dB` PRN-7 SNR gain), and Signal Quality Monitoring (`SQM`) meaconing spoofing detection (`7/7 pytest`).
 - **[sub-noise-floor-multi-emitter-iq-forensics](https://github.com)** — Sub-Noise Floor (`-12 dB SNR`) Multi-Emitter Blind IQ Detection, Coherent Integration & Spectral Kurtosis Forensics Suite.
 - **[mode-s-crc24-pulse-demodulator-benchmark](https://github.com)** — Live 12 MSPS 1090 MHz 2-PPM Pulse Eye-Diagram Reconstruction & Confidence-Guided Soft-Decision Mode-S CRC-24 Syndrome Recovery Benchmark.
+- **[srl-ai-uams](https:https://github.comsrl-ai-uams)** — SRL AI-UAMS V1.3 Passive Counter-UAS / UAV Airspace Monitoring System: RF IQ Welch PSD & GUM U95 SNR, Acoustic Rotor Harmonics, 4/3-Earth Radio-Horizon/FSPL Physics & Anti-Fabrication Governance (`8/8 pytest`).
