@@ -31,6 +31,7 @@ Welcome to **Signal Research Lab** — an independent RF signal processing, wire
 
 | Project | Domain | Key Deliverables |
 | :--- | :--- | :--- |
+| radio-silent-uav-electro-optical-acoustic-fusion-bench | Counter-UAS / Non-RF Fusion | C++17 (pybind11) 4-Mic Acoustic TDOA, Micro-Doppler Blade-Flash HERM & EO/IR EKF for RF-Silent UAVs (7/7 pytest) |
 | **[srl-ai-uams](https:https:https://github.com)** | Counter-UAS / Multi-Sensor EW | Passive RF IQ + Acoustic Rotor Fusion, Radio-Horizon/FSPL Physics & L0–L3 Governance (`8/8 pytest`) |
 | **[pinn-cognitive-ew-cochannel-forensics](https://github.com)** | Cognitive EW / PINN | Parseval-verified co-channel emitter separation (`RelErr=1.63e-16`), MUSIC jammer excision & PINN recovery |
 | [**gnss-anti-jam-crpa-spoofing-forensics-bench**](https://github.com/signalresearchlab-dotcom/gnss-anti-jam-crpa-spoofing-forensics-bench) | GNSS Anti-Jam / EW | 4-Element CRPA spatial nulling (>19 dB suppression, +14.9 dB SNR gain) & SQM meaconing spoofing forensics (6/6 pytest) |
